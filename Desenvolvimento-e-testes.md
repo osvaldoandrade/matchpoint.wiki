@@ -1,0 +1,63 @@
+# Desenvolvimento e testes
+
+O crate e os binários mantêm o namespace `pgm-data`. O produto e sua documentação usam **MatchPoint**. `publish = false` e `license = UNLICENSED` constam no manifesto; acesso ao código não implica concessão de uma licença de software livre.
+
+## Preparar o ambiente
+
+```sh
+git clone https://github.com/osvaldoandrade/matchpoint.git
+cd matchpoint
+cargo build --locked --bin pgm-data
+cargo run --locked --bin pgm-data -- --help
+```
+
+O projeto fixa Rust 1.94.0, incluindo rustfmt e Clippy. Use `Cargo.lock`. Depois da primeira obtenção das dependências, `--offline` permite verificação com o cache local.
+
+## Verificação antes de publicar
+
+```sh
+cargo fmt --all -- --check
+cargo clippy --locked --all-targets --all-features -- -D warnings
+cargo test --locked --all-targets --all-features
+cargo build --locked --release --bin pgm-data --bin pgm-bench
+```
+
+O CI em `.github/workflows/ci.yml` executa formatação, Clippy e testes em macOS para pushes e pull requests. O build release acima é uma verificação local adicional; não substitui publicação ou assinatura de uma distribuição.
+
+## Que evidência os testes cobrem
+
+| Área | Verificação |
+| --- | --- |
+| Formatos e criptografia | Vetores independentes, headers, checksums, GCM/AAD e rejeição de corrupção |
+| Dados | CSV multilinha, Parquet/codec/projeção, strings, ordem, duplicatas e erros de chave |
+| Rede | Fixtures HTTP locais, retries, Range, ETag, deadlines e recuperação de interrupção |
+| Sessão | Login, credenciais em RAM, renovação, mudança de perfil e recusa de flags secretas |
+| Jobs | Checkpoint, pausa, retomada, pin de referência, publicação e exportação sem sobrescrita |
+| Memória e concorrência | Referência compartilhada, negação de mlock, workers e limpeza |
+| Interface | Renderização em tamanhos diferentes, foco, formulários, ajuda e navegação |
+| Pacote | Instalação/uninstall restritos aos caminhos previstos |
+
+Fixtures sintéticos e servidores de loopback não provam aceitação de um serviço real. Testes de render não substituem uma sessão no terminal nativo. Verifique cada integração e plataforma no seu contexto.
+
+Se um sandbox impedir `bind` de loopback com `PermissionDenied`, execute os mesmos testes em um ambiente autorizado que permita servidores locais. Não remova cenários nem mude seu significado para contornar essa limitação.
+
+## Testes e desempenho focados
+
+```sh
+cargo test --locked --test matching_outputs
+cargo test --locked --test matching_auth
+cargo test --locked --test resident_parallel
+cargo run --locked --release --bin pgm-bench -- --rows 1000000
+```
+
+O benchmark usa dados sintéticos locais. Registre hardware, formato, número de linhas, regras, threads e tamanho do filtro para comparar resultados. Uma medição sintética não é garantia de throughput com dados reais.
+
+## Higiene e contribuição
+
+Datasets locais e artefatos em `test-data/`, `target/` e `dist/` não entram no Git. O diretório `tests/fixtures/` contém somente vetores pequenos sintéticos. Use Gitleaks antes de publicar alterações de credenciais, exemplos ou fixtures e revise os arquivos preparados para commit.
+
+Mantenha a ajuda integrada e os exemplos de CLI compatíveis com o executável. Atualize este Wiki junto de mudanças de comportamento e siga [Manutenção do Wiki](https://github.com/osvaldoandrade/matchpoint/wiki/Manutencao-do-Wiki). Licenças e atribuições de terceiros continuam junto dos respectivos assets; a fonte VGA é CC BY-SA 4.0 e permanece sem modificação.
+
+---
+
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
