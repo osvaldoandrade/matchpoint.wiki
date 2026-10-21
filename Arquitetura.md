@@ -57,11 +57,11 @@ Esses contratos vivem neste Wiki junto de suas consequências operacionais: [Mem
 
 ## Decisão: instalação por código-fonte e WSL2
 
-**Contexto.** A aplicação depende de locks e memória bloqueada Unix. O repositório privado impede usar seu endereço raw como bootstrap anônimo. O objetivo é permitir instalação por comando sem alterar dados ou custódia das credenciais.
+**Contexto.** A aplicação depende de locks e memória bloqueada Unix. O código é público no GitHub e a instalação deve começar com um comando de terminal. O objetivo é permitir instalação por comando sem alterar dados ou custódia das credenciais.
 
-**Decisão.** Distribuir somente `install.sh` e `install.ps1` em um repositório de bootstrap acessível. O instalador Unix clona a aplicação com acesso autorizado, usa Rust exato e Cargo.lock e publica comandos por usuário. Windows usa Ubuntu no WSL2, escolha explícita para conservar o comportamento Unix. O instalador é opt-in; não roda na inicialização da aplicação.
+**Decisão.** Distribuir somente `install.sh` e `install.ps1` em um repositório de bootstrap acessível. O instalador Unix clona a aplicação, usa Rust exato e Cargo.lock e publica comandos por usuário. Windows usa Ubuntu no WSL2, escolha explícita para conservar o comportamento Unix. O instalador é opt-in; não roda na inicialização da aplicação.
 
-**Alternativas.** Um `.exe` nativo exige portar locks e memória; pacotes assinados por plataforma exigem uma esteira distinta. Continuam fora deste fluxo. Um bootstrap dentro do repositório privado exigiria autenticação antes do primeiro download.
+**Alternativas.** Um `.exe` nativo exige portar locks e memória; pacotes assinados por plataforma exigem uma esteira distinta. Continuam fora deste fluxo. O repositório dedicado aos scripts mantém um endereço de distribuição separado do código da aplicação.
 
 **Invariantes e limites de confiança.** O usuário confia nos scripts, no código aprovado, no toolchain Rust, nos registros de dependências e nas distribuições oficiais das ferramentas. Arquivos são obtidos por HTTPS com timeout; GitHub CLI e CMake têm versão fixada e checksum antes da extração. O login usa o fluxo padrão do GitHub; nenhum segredo é argumento do instalador. Git e Cargo podem usar a configuração que o usuário já possui. Não há compilação privilegiada, coleta de telemetria ou alteração de dados de jobs.
 
@@ -69,7 +69,7 @@ Esses contratos vivem neste Wiki junto de suas consequências operacionais: [Mem
 
 | Categoria | Tratamento |
 | --- | --- |
-| Spoofing | HTTPS e autorização GitHub para o código privado |
+| Spoofing | HTTPS e autenticação GitHub quando o ambiente exigir acesso autorizado |
 | Tampering | Checksums de ferramentas, Cargo.lock, identidade de commit, ownership e recusa de symlinks |
 | Repudiation | Recibo local de commit/Rust e status por fase; não constitui trilha assinada |
 | Information disclosure | Login GitHub padrão; instalador não recebe segredos do DAT; diagnóstico sem credenciais |
@@ -79,6 +79,14 @@ Esses contratos vivem neste Wiki junto de suas consequências operacionais: [Mem
 **Consequências.** A primeira compilação usa rede, CPU, memória e disco. Pacotes de sistema podem pedir sudo; macOS/WSL podem exigir uma etapa interativa e repetição do comando. Instalações têm namespace marcado, clone gerenciado e versões por commit. Diretórios sem ownership, symlinks de destino e executáveis alheios são recusados. O código novo só substitui o executável depois de compilar e responder a `--version`.
 
 **Operação e reversão.** A saída registra fase, status e duração; o recibo registra commit e Rust. Não existe serviço permanente de instalação, dashboard ou alerta remoto. A reversão recompila um commit aprovado com `--ref`; uma falha de build mantém o executável anterior. Uma mudança no instalador é revertida por commit normal, sem reescrever o histórico. Detalhes estão em [Instalação](https://github.com/osvaldoandrade/matchpoint/wiki/Instalacao).
+
+### Autorização de publicação de 20/10/2026
+
+O mantenedor aprovou expressamente esta publicação com a resposta **“Autorizo.”**, após receber o escopo do [PR #1](https://github.com/osvaldoandrade/matchpoint/pull/1), commit `f2ed73d`, e o registro de riscos. A autorização abrange o merge, a distribuição dos scripts e a atualização deste Wiki. Ao confirmar a visibilidade final, o mantenedor escolheu expressamente **“Manter público”** para o código da aplicação.
+
+A exceção pontual dispensa, nesta publicação, as duas aprovações humanas (uma sênior/CODEOWNER) e a comprovação completa das metas de cobertura estrutural de 90% das alterações/85% do pacote e mutação de 70%. Essas métricas não foram medidas; sete mutantes comportamentais detectados são uma amostra, sem equivalência a um score completo.
+
+A [execução de CI aprovada](https://github.com/osvaldoandrade/matchpoint/actions/runs/39524892691) passou em macOS, Linux, PowerShell Windows e segurança. Foram validados builds e instalações reais em macOS/Linux, 19 contratos do instalador, cinco contratos PowerShell e 253 testes Rust por plataforma. Não houve instalação completa em um host Windows/WSL real. A exceção não altera a política para alterações futuras.
 
 ---
 

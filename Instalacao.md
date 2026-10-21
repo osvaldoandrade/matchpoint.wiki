@@ -1,6 +1,6 @@
 # Instalação
 
-Instale pelo terminal. O script prepara as ferramentas de compilação, obtém o código autorizado e instala **MatchPoint** para seu usuário. A comparação continua local.
+Instale pelo terminal. O script prepara as ferramentas de compilação, obtém o código do projeto e instala **MatchPoint** para seu usuário. A comparação continua local.
 
 | Sistema | Caminho |
 | --- | --- |
@@ -46,9 +46,9 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\install-matchpoint.ps1 -Di
 
 ## Acesso ao código e ferramentas
 
-O pequeno repositório [matchpoint-install](https://github.com/osvaldoandrade/matchpoint-install) distribui somente os scripts. O [código da aplicação](https://github.com/osvaldoandrade/matchpoint) permanece privado: a sua conta precisa ter acesso.
+O pequeno repositório [matchpoint-install](https://github.com/osvaldoandrade/matchpoint-install) distribui somente os scripts. O [código da aplicação](https://github.com/osvaldoandrade/matchpoint) é público; a clonagem padrão não exige login no GitHub.
 
-Credenciais Git já configuradas são reutilizadas. Se faltar autenticação, o instalador obtém GitHub CLI oficial, verifica o checksum e abre o fluxo padrão de login no navegador. Use sua conta autorizada; o instalador não pede tokens em parâmetros. Em um terminal sem interação, configure o acesso Git antes de instalar.
+Se o seu ambiente exigir autenticação Git, credenciais já configuradas são reutilizadas. Quando necessário, o instalador obtém GitHub CLI oficial, verifica o checksum e abre o fluxo padrão de login no navegador. O instalador não pede tokens em parâmetros. Em um terminal sem interação e com acesso restrito, configure o acesso Git antes de instalar.
 
 Rust segue a versão exata de `rust-toolchain.toml`, atualmente **1.94.0**. Uma toolchain compatível existente é reutilizada; se necessário, o instalador usa o [rustup oficial](https://rust-lang.github.io/rustup/installation/index.html), sem trocar sua toolchain padrão. A compilação executa `cargo build --locked --release --bin pgm-data --target-dir target`.
 

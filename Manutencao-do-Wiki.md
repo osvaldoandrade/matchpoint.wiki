@@ -4,7 +4,7 @@ Este Wiki é a documentação canônica do MatchPoint. O repositório principal 
 
 ## Editar pelo GitHub
 
-Abra a página, escolha **Edit**, revise em **Preview** e salve com uma mensagem que descreva a alteração. Verifique os links e a navegação depois de salvar. O acesso de leitura/escrita segue as permissões do repositório privado.
+Abra a página, escolha **Edit**, revise em **Preview** e salve com uma mensagem que descreva a alteração. Verifique os links e a navegação depois de salvar. A leitura do Wiki é pública; a escrita segue as permissões do repositório e fica restrita aos responsáveis autorizados.
 
 ## Editar pelo Git
 
