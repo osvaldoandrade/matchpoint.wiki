@@ -1,5 +1,9 @@
 # Contrato de transporte PGMENC01
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Transporte-PGMENC01) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-PGMENC01-transport) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Transporte-PGMENC01)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Transporte-PGMENC01) para usar o endereço com idioma.
+
 O DAT entregue à aplicação é um envelope autenticado **AES-256-GCM**. Todos os inteiros são unsigned **big-endian**. O payload sem criptografia é um DAT nativo ou do provedor, raw/GZip conforme seu formato.
 
 ## Estrutura do corpo HTTP
@@ -49,4 +53,4 @@ Veja [vetores sintéticos independentes](https://github.com/osvaldoandrade/match
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

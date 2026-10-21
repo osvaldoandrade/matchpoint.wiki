@@ -1,6 +1,10 @@
 # Desenvolvimento e testes
 
-O crate e os binários mantêm o namespace `pgm-data`. O produto e sua documentação usam **MatchPoint**. `publish = false` e `license = UNLICENSED` constam no manifesto; acesso ao código não implica concessão de uma licença de software livre.
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Desenvolvimento-e-testes) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Development-and-testing) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Desarrollo-y-pruebas)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Desenvolvimento-e-testes) para usar o endereço com idioma.
+
+O crate e os binários mantêm o namespace `pgm-data`. O produto e sua documentação usam **MatchPoint**. O código do projeto usa a [licença MIT](https://github.com/osvaldoandrade/matchpoint/blob/main/LICENSE), também declarada por `license = "MIT"` no manifesto. `publish = false` mantém desabilitada a publicação no registro de crates; isso não altera a licença. A fonte VGA de terceiros mantém sua licença CC BY-SA 4.0 e sua atribuição em `assets/fonts/`.
 
 ## Preparar o ambiente
 
@@ -62,8 +66,8 @@ O benchmark usa dados sintéticos locais. Registre hardware, formato, número de
 
 Datasets locais e artefatos em `test-data/`, `target/` e `dist/` não entram no Git. O diretório `tests/fixtures/` contém somente vetores pequenos sintéticos. Use Gitleaks antes de publicar alterações de credenciais, exemplos ou fixtures e revise os arquivos preparados para commit.
 
-Mantenha a ajuda integrada e os exemplos de CLI compatíveis com o executável. Atualize este Wiki junto de mudanças de comportamento e siga [Manutenção do Wiki](https://github.com/osvaldoandrade/matchpoint/wiki/Manutencao-do-Wiki). Licenças e atribuições de terceiros continuam junto dos respectivos assets; a fonte VGA é CC BY-SA 4.0 e permanece sem modificação.
+Mantenha a ajuda integrada e os exemplos de CLI compatíveis com o executável. Atualize este Wiki junto de mudanças de comportamento e siga [Manutenção do Wiki](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Manutencao-do-Wiki). Licenças e atribuições de terceiros continuam junto dos respectivos assets; a fonte VGA é CC BY-SA 4.0 e permanece sem modificação.
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

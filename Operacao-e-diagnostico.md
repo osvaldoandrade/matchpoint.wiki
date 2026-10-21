@@ -1,5 +1,9 @@
 # Operação e diagnóstico
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Operacao-e-diagnostico) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Operations-and-diagnostics) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Operacion-y-diagnostico)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Operacao-e-diagnostico) para usar o endereço com idioma.
+
 Comece pelo UUID do job, pela fase **LIVE ACTIVITY** e pela última mensagem. A ausência de progresso de linhas durante OAuth ou download não significa que o matching local esteja travado.
 
 ## Diagnóstico por sintoma
@@ -39,12 +43,12 @@ Não edite manualmente pins, contadores ou hashes para forçar retomada. Não co
 
 `matching/events.log` registra eventos de ciclo de vida, fases e categorias sem valores de chave ou credenciais. `pgm-data doctor` é local: configuração presente e preload verificado não comprovam disponibilidade atual da API.
 
-Evite compartilhar o `job status` ou arquivos de entrada sem revisão; eles podem revelar caminhos e metadados de trabalho. Resuma evidências com os mínimos campos necessários. Use o [glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ) para alinhar os termos com a equipe responsável pelo produtor.
+Evite compartilhar o `job status` ou arquivos de entrada sem revisão; eles podem revelar caminhos e metadados de trabalho. Resuma evidências com os mínimos campos necessários. Use o [glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ) para alinhar os termos com a equipe responsável pelo produtor.
 
 ## Arquivos a preservar
 
-Preserve o diretório completo do job e seus checkpoints, configurações externas e resultados fora do armazenamento. Em caso de reinstalação, veja [Distribuição macOS](https://github.com/osvaldoandrade/matchpoint/wiki/Distribuicao-macOS). O backup não contém DAT nem chave AES; a recuperação de um job após reinício ainda depende do snapshot original.
+Preserve o diretório completo do job e seus checkpoints, configurações externas e resultados fora do armazenamento. Em caso de reinstalação, veja [Distribuição macOS](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Distribuicao-macOS). O backup não contém DAT nem chave AES; a recuperação de um job após reinício ainda depende do snapshot original.
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

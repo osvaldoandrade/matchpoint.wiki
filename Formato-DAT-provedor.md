@@ -1,6 +1,10 @@
 # Contrato PGMBLOOM de provedor v1
 
-Formato de leitura independente do [nativo](https://github.com/osvaldoandrade/matchpoint/wiki/Formato-DAT-nativo). O conteúdo sem criptografia é raw ou um membro GZip simples, com **header de 64 bytes**, array de bits e trailer SHA-256 de 32 bytes. Inteiros e f64 são **big-endian**.
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Formato-DAT-provedor) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Provider-DAT-format) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Formato-DAT-proveedor)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Formato-DAT-provedor) para usar o endereço com idioma.
+
+Formato de leitura independente do [nativo](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Formato-DAT-nativo). O conteúdo sem criptografia é raw ou um membro GZip simples, com **header de 64 bytes**, array de bits e trailer SHA-256 de 32 bytes. Inteiros e f64 são **big-endian**.
 
 | Offset | Bytes | Conteúdo |
 | --- | --- | --- |
@@ -43,4 +47,4 @@ O snapshot é imutável: o encoder nativo não insere nem reescreve seus bits. A
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

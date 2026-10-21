@@ -1,5 +1,9 @@
 # Instalação
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Instalacao) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Installation) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Instalacion)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Instalacao) para usar o endereço com idioma.
+
 Instale pelo terminal. O script prepara as ferramentas de compilação, obtém o código do projeto e instala **MatchPoint** para seu usuário. A comparação continua local.
 
 | Sistema | Caminho |
@@ -52,7 +56,7 @@ Se o seu ambiente exigir autenticação Git, credenciais já configuradas são r
 
 Rust segue a versão exata de `rust-toolchain.toml`, atualmente **1.94.0**. Uma toolchain compatível existente é reutilizada; se necessário, o instalador usa o [rustup oficial](https://rust-lang.github.io/rustup/installation/index.html), sem trocar sua toolchain padrão. A compilação executa `cargo build --locked --release --bin pgm-data --target-dir target`.
 
-A instalação pode demorar alguns minutos na primeira execução e precisa de rede, espaço para as dependências e memória de compilação. Configure URLs, credenciais e chave DAT na TUI conforme [Primeiros passos](https://github.com/osvaldoandrade/matchpoint/wiki/Primeiros-passos).
+A instalação pode demorar alguns minutos na primeira execução e precisa de rede, espaço para as dependências e memória de compilação. Configure URLs, credenciais e chave DAT na TUI conforme [Primeiros passos](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Primeiros-passos).
 
 ## Destinos e opções
 
@@ -100,7 +104,7 @@ A última linha informa `result`, `stage` e `elapsed_seconds`. Corrija a causa i
 | Outro instalador em execução | Aguarde; se houve encerramento forçado, confirme que não há processo ativo antes de remover o diretório vazio `lib/matchpoint/install.lock` |
 | Compilação falhou | Verifique a primeira mensagem de Cargo, rede e espaço; o executável anterior permanece |
 | `matchpoint` não encontrado | Abra novo terminal ou carregue o arquivo `share/matchpoint/env` impresso pelo instalador |
-| DAT falha em `mlock` | Consulte [Memória e paralelismo](https://github.com/osvaldoandrade/matchpoint/wiki/Memoria-e-paralelismo); instalar o programa não altera os limites de memória do sistema |
+| DAT falha em `mlock` | Consulte [Memória e paralelismo](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Memoria-e-paralelismo); instalar o programa não altera os limites de memória do sistema |
 
 ## Onde os dados ficam
 
@@ -125,8 +129,8 @@ cargo build --locked --release --bin pgm-data
 ./target/release/pgm-data --help
 ```
 
-Para `.pkg`, `.dmg` e o launcher Ghostty, consulte [Distribuição macOS](https://github.com/osvaldoandrade/matchpoint/wiki/Distribuicao-macOS) e [Interface terminal](https://github.com/osvaldoandrade/matchpoint/wiki/Interface-terminal).
+Para `.pkg`, `.dmg` e o launcher Ghostty, consulte [Distribuição macOS](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Distribuicao-macOS) e [Interface terminal](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Interface-terminal).
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

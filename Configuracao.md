@@ -1,5 +1,9 @@
 # Configuração
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Configuracao) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Configuration) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Configuracion)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Configuracao) para usar o endereço com idioma.
+
 Os endpoints começam vazios e são configurados externamente. As preferências de matching ficam em `matching/settings.json` dentro do diretório de dados. Use a TUI ou `bloom configure`; evite editar arquivos enquanto houver trabalho ativo.
 
 ## Aba API
@@ -24,7 +28,7 @@ Os endpoints começam vazios e são configurados externamente. As preferências 
 | Form fields / `download_form` | `{}` | Até 16 campos não secretos; 4.096 bytes no total |
 | Loopback / `allow_http_loopback` | `false` | HTTP somente em hosts de loopback para testes |
 
-O limite de download conta o corpo transferido; memória máxima do filtro não equivale ao pico total do processo. Leia [Memória e paralelismo](https://github.com/osvaldoandrade/matchpoint/wiki/Memoria-e-paralelismo).
+O limite de download conta o corpo transferido; memória máxima do filtro não equivale ao pico total do processo. Leia [Memória e paralelismo](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Memoria-e-paralelismo).
 
 Em Settings, **Tab** percorre e faz scroll pelos campos, setas ou **Space** alteram seletores e **Ctrl+S** salva. Mudanças de DAT, escopo, modo de download ou campos de formulário exigem novo login. Client ID, secret, token URL e chave AES da sessão são alterados saindo com **L** e entrando novamente na Home.
 
@@ -44,7 +48,7 @@ Novos jobs copiam as regras. Jobs existentes preservam sua regra e fingerprint; 
 
 ## Secrets e Appearance
 
-**Secrets** mostra estado de sessão/token e **Renew token**. Não é um editor de client secret ou chave AES. **Appearance** controla a apresentação; veja [Interface do terminal](https://github.com/osvaldoandrade/matchpoint/wiki/Interface-terminal). Nenhuma dessas preferências deve conter segredos em texto livre.
+**Secrets** mostra estado de sessão/token e **Renew token**. Não é um editor de client secret ou chave AES. **Appearance** controla a apresentação; veja [Interface do terminal](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Interface-terminal). Nenhuma dessas preferências deve conter segredos em texto livre.
 
 ## Compatibilidade de arquivos
 
@@ -54,4 +58,4 @@ Novos jobs copiam as regras. Jobs existentes preservam sua regra e fingerprint; 
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

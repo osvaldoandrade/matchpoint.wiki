@@ -1,5 +1,9 @@
 # Jobs, pausa e recuperação
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Jobs-e-recuperacao) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Jobs-and-recovery) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Jobs-y-recuperacion)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Jobs-e-recuperacao) para usar o endereço com idioma.
+
 Um job é a unidade durável de trabalho: UUID, cópia da entrada, regras, fingerprint do filtro, destino primário, contadores e checkpoint. Retome essa unidade em vez de recriá-la a cada falha.
 
 ## Estados e retomada
@@ -42,7 +46,7 @@ Checkpoints são confirmados a cada 100.000 registros por padrão e ao pausar. E
 
 ## Falha durante o download
 
-Se a entrada já foi preparada, o UUID permanece em Jobs: corrija fonte, autenticação ou rede e pressione **R**. Falhas anteriores à preparação devolvem o formulário New Job para correção. Leia [Downloads e retries](https://github.com/osvaldoandrade/matchpoint/wiki/Downloads-e-retries) antes de alterar limites.
+Se a entrada já foi preparada, o UUID permanece em Jobs: corrija fonte, autenticação ou rede e pressione **R**. Falhas anteriores à preparação devolvem o formulário New Job para correção. Leia [Downloads e retries](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Downloads-e-retries) antes de alterar limites.
 
 ## Exclusão
 
@@ -62,4 +66,4 @@ Pause ou encerre o aplicativo, copie seu diretório de dados como unidade consis
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

@@ -1,5 +1,9 @@
 # Contrato PGMBLOOM nativo v1
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Formato-DAT-nativo) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Native-DAT-format) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Formato-DAT-nativo)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Formato-DAT-nativo) para usar o endereço com idioma.
+
 Um DAT nativo contém um único membro GZip simples, sem filename/comment/extra opcionais. A descompressão produz exatamente um header de **128 bytes** e o array de bits. Inteiros são unsigned **little-endian**; o FPP é IEEE-754 f64 little-endian.
 
 | Offset | Bytes | Conteúdo |
@@ -39,10 +43,10 @@ O builder parte de `m = ceil(-n ln(p) / ln(2)^2)`, arredonda para múltiplo de 6
 
 Seed de produção usa 16 bytes aleatórios. Transformação e trim estão no header e devem coincidir com a regra do consumidor. Versão, algoritmo, flags, tamanho, CRC GZip, checksum e memória são validados; bytes extras ou envelopes desconhecidos são erros.
 
-Este layout é diferente do [header de 64 bytes do provedor](https://github.com/osvaldoandrade/matchpoint/wiki/Formato-DAT-provedor), embora ambos comecem com `PGMBLOOM`. O cliente detecta explicitamente o layout e não converte um no outro.
+Este layout é diferente do [header de 64 bytes do provedor](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Formato-DAT-provedor), embora ambos comecem com `PGMBLOOM`. O cliente detecta explicitamente o layout e não converte um no outro.
 
 **Implementação:** [formato nativo e builder](https://github.com/osvaldoandrade/matchpoint/blob/main/src/matching/format.rs), [regras](https://github.com/osvaldoandrade/matchpoint/blob/main/src/matching/rules.rs).
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

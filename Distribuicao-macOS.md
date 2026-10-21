@@ -1,5 +1,9 @@
 # Distribuição no macOS
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Distribuicao-macOS) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-macOS-distribution) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Distribucion-macOS)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Distribuicao-macOS) para usar o endereço com idioma.
+
 O Makefile oferece instalação de usuário, binários, pacotes e imagem de disco. Gerar um `.pkg` ou `.dmg` localmente não equivale a uma versão assinada, notarizada e publicada.
 
 ## Alvos disponíveis
@@ -44,4 +48,4 @@ Guarde o último artefato validado e seu checksum fora de `dist/` antes de usar 
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

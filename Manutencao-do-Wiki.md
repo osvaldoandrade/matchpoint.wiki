@@ -1,5 +1,9 @@
 # Manutenção do Wiki
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Manutencao-do-Wiki) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Maintaining-the-Wiki) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Mantenimiento-del-Wiki)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Manutencao-do-Wiki) para usar o endereço com idioma.
+
 Este Wiki é a documentação canônica do MatchPoint. O repositório principal mantém links de entrada, avisos legais e ajuda integrada ao programa. Guias, contratos e procedimentos completos são mantidos aqui.
 
 ## Editar pelo GitHub
@@ -17,7 +21,7 @@ git branch --show-current
 git pull --ff-only
 ```
 
-Edite arquivos `.md` na raiz. O nome do arquivo determina o endereço da página; mantenha slugs estáveis, sem acentos ou caracteres especiais, e títulos em português no conteúdo. `_Sidebar.md` define a navegação e `_Footer.md` define o rodapé.
+Edite arquivos `.md` na raiz. O nome do arquivo determina o endereço da página; mantenha slugs estáveis, sem acentos ou caracteres especiais, e títulos no idioma da página dentro do conteúdo. `_Sidebar.md` define a navegação e `_Footer.md` define o rodapé.
 
 ```sh
 git diff --check
@@ -50,6 +54,14 @@ Mudanças no código e no Wiki têm commits separados. Faça referência cruzada
 
 **Referência da plataforma:** [editar páginas localmente](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages), [sidebar e footer](https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki).
 
+## Idiomas e equivalência
+
+A Home oferece **Português · English · Español**. Cada idioma tem as mesmas 23 páginas: `PT-BR-*`, `EN-*` e `ES-*`. O seletor no topo de cada página leva ao mesmo assunto nos outros idiomas. A barra lateral é compartilhada por todo o Wiki; seus índices agrupam os idiomas explicitamente.
+
+As páginas portuguesas sem prefixo continuam disponíveis para preservar links antigos, com indicação da página localizada correspondente. Use os endereços com prefixo nos links novos. A Home sem prefixo permanece como entrada geral.
+
+Não há tradução ou sincronização automática. Quando um contrato, comando ou procedimento mudar, atualize as três versões no mesmo conjunto de publicação. Preserve flags, nomes de campos, magic bytes, exemplos executáveis, unidades e limites; traduza a explicação. Confira os três links equivalentes e os destinos internos antes do push. A licença MIT do código e a licença de cada asset de terceiros permanecem as mesmas em todos os idiomas.
+
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

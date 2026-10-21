@@ -1,3 +1,3 @@
-**MatchPoint** · [Início](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [CLI](https://github.com/osvaldoandrade/matchpoint/wiki/Referencia-CLI) · [Diagnóstico](https://github.com/osvaldoandrade/matchpoint/wiki/Operacao-e-diagnostico) · [Código](https://github.com/osvaldoandrade/matchpoint)
+**MatchPoint** · [Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Home) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Inicio) · [Code · Código](https://github.com/osvaldoandrade/matchpoint)
 
-Documentação da versão 0.1.0. Executável e armazenamento: `pgm-data`.
+0.1.0 · `matchpoint` / `pgm-data` · [MIT](https://github.com/osvaldoandrade/matchpoint/blob/main/LICENSE)

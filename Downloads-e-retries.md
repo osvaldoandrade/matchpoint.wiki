@@ -1,5 +1,9 @@
 # Downloads, limites e retries
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Downloads-e-retries) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Downloads-and-retries) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Descargas-y-reintentos)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Downloads-e-retries) para usar o endereço com idioma.
+
 O download obtém uma referência binária para o job; a comparação dos identificadores só começa depois da autenticação e validação completa. As transferências de DAT usam **HTTP/1.1 com TLS verificado**. O cliente de OAuth mantém sua configuração própria.
 
 ## Escolher o modo
@@ -54,8 +58,8 @@ Headers/body consistentes não dispensam AES-GCM e checksums. Redirecionamentos 
 
 O job preparado permanece disponível para **R** ou `job resume`. HTTP 504 é resposta do gateway; ampliar o timeout local não altera o prazo do servidor. Queda de velocidade ou reset de stream sozinho não comprova rate limit. Use status 429, Retry-After e evidência do provedor para essa conclusão.
 
-Veja [Diagnóstico operacional](https://github.com/osvaldoandrade/matchpoint/wiki/Operacao-e-diagnostico).
+Veja [Diagnóstico operacional](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Operacao-e-diagnostico).
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

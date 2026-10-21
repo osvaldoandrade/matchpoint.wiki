@@ -1,5 +1,9 @@
 # Datasets e regras de matching
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Datasets-e-regras) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Datasets-and-rules) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Datasets-y-reglas)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Datasets-e-regras) para usar o endereço com idioma.
+
 O domínio do identificador é livre: clientes, dispositivos, produtos, contas ou eventos. Selecione uma coluna e reproduza exatamente a representação usada pelo produtor da referência.
 
 ## Formatos aceitos
@@ -44,8 +48,8 @@ Os comandos de matching solicitam a chave AES em prompt oculto e usam a fonte pr
 
 O job copia a entrada para seu armazenamento e registra SHA-256, regra e contagem. Uma retomada valida a cópia e a regra fixadas. Alterar o arquivo original depois da preparação não altera a cópia do job. Preserve espaço para o dataset original, a cópia interna e o resultado.
 
-Veja [Resultados e integridade](https://github.com/osvaldoandrade/matchpoint/wiki/Resultados-e-integridade) e [Produção de DAT](https://github.com/osvaldoandrade/matchpoint/wiki/Producao-de-DAT).
+Veja [Resultados e integridade](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Resultados-e-integridade) e [Produção de DAT](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Producao-de-DAT).
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

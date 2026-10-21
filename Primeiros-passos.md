@@ -1,10 +1,14 @@
 # Primeiros passos
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Primeiros-passos) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Getting-started) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Primeros-pasos)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Primeiros-passos) para usar o endereço com idioma.
+
 Ao concluir este guia, você terá validado a instalação e saberá executar um job completo. O instalador fornece o comando `matchpoint`; o nome `pgm-data` continua disponível para os mesmos comandos.
 
 ## 1. Valide a instalação sem acessar serviços
 
-Siga [Instalação](https://github.com/osvaldoandrade/matchpoint/wiki/Instalacao) e confirme:
+Siga [Instalação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Instalacao) e confirme:
 
 ```sh
 matchpoint --version
@@ -32,7 +36,7 @@ pgm-data bloom build --input customers.csv --key customer_id \
 pgm-data bloom inspect reference.dat
 ```
 
-`build` gera um DAT nativo binário sem criptografia; `inspect` verifica esse arquivo local e mostra metadados em JSON. O consumo pela aplicação exige a integração descrita a seguir. Não aponte o download criptografado para esse arquivo sem o envelope [PGMENC01](https://github.com/osvaldoandrade/matchpoint/wiki/Transporte-PGMENC01).
+`build` gera um DAT nativo binário sem criptografia; `inspect` verifica esse arquivo local e mostra metadados em JSON. O consumo pela aplicação exige a integração descrita a seguir. Não aponte o download criptografado para esse arquivo sem o envelope [PGMENC01](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Transporte-PGMENC01).
 
 ## 2. Tenha os dados da integração
 
@@ -67,10 +71,10 @@ pgm-data match --input customers.csv --key customer_id \
   --transform sha256 --threads 4 --output results.txt
 ```
 
-A persistência de `auth credentials` usa o Keychain do macOS. Em Linux/WSL2, use o login da TUI, que mantém as credenciais em RAM durante a sessão. `auth credentials` solicita os segredos sem eco. `match` solicita a chave AES sem eco e imprime o estado e o destino do resultado; ele não imprime as linhas do resultado em stdout. Leia [Autenticação](https://github.com/osvaldoandrade/matchpoint/wiki/Autenticacao-e-segredos) para entender a diferença entre a sessão da TUI e as credenciais da CLI.
+A persistência de `auth credentials` usa o Keychain do macOS. Em Linux/WSL2, use o login da TUI, que mantém as credenciais em RAM durante a sessão. `auth credentials` solicita os segredos sem eco. `match` solicita a chave AES sem eco e imprime o estado e o destino do resultado; ele não imprime as linhas do resultado em stdout. Leia [Autenticação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Autenticacao-e-segredos) para entender a diferença entre a sessão da TUI e as credenciais da CLI.
 
-**Se a operação falhar:** preserve o UUID, corrija a causa e retome o mesmo job. Veja [Jobs e recuperação](https://github.com/osvaldoandrade/matchpoint/wiki/Jobs-e-recuperacao).
+**Se a operação falhar:** preserve o UUID, corrija a causa e retome o mesmo job. Veja [Jobs e recuperação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Jobs-e-recuperacao).
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

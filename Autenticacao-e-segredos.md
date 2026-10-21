@@ -1,5 +1,9 @@
 # Autenticação e segredos
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Autenticacao-e-segredos) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Authentication-and-secrets) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Autenticacion-y-secretos)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Autenticacao-e-segredos) para usar o endereço com idioma.
+
 A integração usa uma URL de token e uma URL de DAT. A URL de token recebe aquisição e renovação; o DAT usa autorização Bearer e entrega um corpo PGMENC01. Não existe requisição HTTP por identificador no fluxo de matching.
 
 ## Sessão interativa e CLI
@@ -42,7 +46,7 @@ O perfil vincula as credenciais e os downloads ao armazenamento, DAT URL, token 
 
 Use Base64 padrão com padding que decodifique exatamente **32 bytes**. É a chave AES bruta, sem derivação por senha. O login valida a sintaxe; só a autenticação GCM do DAT confirma a correspondência da chave com a referência.
 
-Uma chave incorreta exige sair e entrar novamente com a chave correta. Falhas de header, comprimento ou SHA são problemas do envelope/transferência e devem ser corrigidas antes de atribuir a falha à chave. Veja [Contrato PGMENC01](https://github.com/osvaldoandrade/matchpoint/wiki/Transporte-PGMENC01).
+Uma chave incorreta exige sair e entrar novamente com a chave correta. Falhas de header, comprimento ou SHA são problemas do envelope/transferência e devem ser corrigidas antes de atribuir a falha à chave. Veja [Contrato PGMENC01](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Transporte-PGMENC01).
 
 ## Limites de proteção
 
@@ -52,4 +56,4 @@ Os mapeamentos de DAT e chave controlados pela aplicação são bloqueados e zer
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

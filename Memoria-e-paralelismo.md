@@ -1,5 +1,9 @@
 # Memória e paralelismo
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Memoria-e-paralelismo) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Memory-and-parallelism) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Memoria-y-paralelismo)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Memoria-e-paralelismo) para usar o endereço com idioma.
+
 O DAT transferido, os estágios controlados de descriptografia e o array de bits usam mapeamentos anônimos bloqueados com `mlock`. Se o sistema não permitir bloquear a memória, o carregamento falha. Não há fallback do DAT para arquivo ou memória desbloqueada.
 
 ## Ciclo de vida da referência
@@ -56,4 +60,4 @@ No primeiro lançamento desta política, o serviço remove somente arquivos de c
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

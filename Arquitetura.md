@@ -1,5 +1,9 @@
 # Arquitetura do MatchPoint
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Arquitetura) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Architecture) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Arquitectura)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Arquitetura) para usar o endereço com idioma.
+
 MatchPoint é uma aplicação local com CLI e TUI sobre o mesmo serviço de matching. A rede obtém token e uma referência DAT; os identificadores do dataset são comparados **localmente**, sem chamadas HTTP por registro.
 
 ```mermaid
@@ -53,7 +57,7 @@ Há componentes de processamento remoto/SQLite mantidos na biblioteca para compa
 
 O Bloom reduz o custo de representação, mas positivos são probabilísticos. O pin de snapshot oferece consistência de retomada, mas exige a disponibilidade daquele snapshot depois de reiniciar. RAM bloqueada protege os mapeamentos controlados, mas o carregamento falha se o sistema negar `mlock`. Entrada e checkpoints duráveis permitem recuperação, mas exigem espaço em disco e proteção dos identificadores originais.
 
-Esses contratos vivem neste Wiki junto de suas consequências operacionais: [Memória](https://github.com/osvaldoandrade/matchpoint/wiki/Memoria-e-paralelismo), [Recuperação](https://github.com/osvaldoandrade/matchpoint/wiki/Jobs-e-recuperacao) e [Resultados](https://github.com/osvaldoandrade/matchpoint/wiki/Resultados-e-integridade).
+Esses contratos vivem neste Wiki junto de suas consequências operacionais: [Memória](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Memoria-e-paralelismo), [Recuperação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Jobs-e-recuperacao) e [Resultados](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Resultados-e-integridade).
 
 ## Decisão: instalação por código-fonte e WSL2
 
@@ -78,7 +82,7 @@ Esses contratos vivem neste Wiki junto de suas consequências operacionais: [Mem
 
 **Consequências.** A primeira compilação usa rede, CPU, memória e disco. Pacotes de sistema podem pedir sudo; macOS/WSL podem exigir uma etapa interativa e repetição do comando. Instalações têm namespace marcado, clone gerenciado e versões por commit. Diretórios sem ownership, symlinks de destino e executáveis alheios são recusados. O código novo só substitui o executável depois de compilar e responder a `--version`.
 
-**Operação e reversão.** A saída registra fase, status e duração; o recibo registra commit e Rust. Não existe serviço permanente de instalação, dashboard ou alerta remoto. A reversão recompila um commit aprovado com `--ref`; uma falha de build mantém o executável anterior. Uma mudança no instalador é revertida por commit normal, sem reescrever o histórico. Detalhes estão em [Instalação](https://github.com/osvaldoandrade/matchpoint/wiki/Instalacao).
+**Operação e reversão.** A saída registra fase, status e duração; o recibo registra commit e Rust. Não existe serviço permanente de instalação, dashboard ou alerta remoto. A reversão recompila um commit aprovado com `--ref`; uma falha de build mantém o executável anterior. Uma mudança no instalador é revertida por commit normal, sem reescrever o histórico. Detalhes estão em [Instalação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Instalacao).
 
 ### Autorização de publicação de 20/10/2026
 
@@ -90,4 +94,4 @@ A [execução de CI aprovada](https://github.com/osvaldoandrade/matchpoint/actio
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

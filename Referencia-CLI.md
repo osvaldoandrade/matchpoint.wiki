@@ -1,5 +1,9 @@
 # Referência da CLI
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Referencia-CLI) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-CLI-reference) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Referencia-CLI)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Referencia-CLI) para usar o endereço com idioma.
+
 O executável é `pgm-data`. Cada comando aceita `--help`; `-h` mostra ajuda curta e `--help` inclui os exemplos disponíveis.
 
 ## Comandos principais
@@ -91,4 +95,4 @@ Para confirmar processamento completo, consulte `job status` e exija `state = CO
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

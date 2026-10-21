@@ -1,5 +1,9 @@
 # Interface do terminal
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Interface-terminal) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Terminal-interface) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Interfaz-de-terminal)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Interface-terminal) para usar o endereço com idioma.
+
 Abra `pgm-data tui` ou execute `pgm-data` em um terminal interativo. A Home começa em **Sign in**. Ações que precisam da referência só ficam disponíveis depois da autenticação.
 
 ## Fluxo de trabalho
@@ -67,4 +71,4 @@ A fonte PxPlus IBM VGA 8x16 é de VileR, distribuída sem modificação sob CC B
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

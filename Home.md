@@ -1,39 +1,46 @@
 # MatchPoint
 
-### Matching local. Dados sob seu controle.
+<a id="matching-local-dados-sob-seu-controle"></a>
 
-Compare identificadores de arquivos **CSV e Parquet** com grandes coleções de referência. Cada job usa um DAT autenticado e uma referência imutável em memória; a comparação acontece localmente, preservando ordem, duplicatas e as chaves originais.
+### Local matching. Documentation in your language.
 
-**[Instalar com um comando](https://github.com/osvaldoandrade/matchpoint/wiki/Instalacao)** · **[Começar agora](https://github.com/osvaldoandrade/matchpoint/wiki/Primeiros-passos)** · **[Referência de comandos](https://github.com/osvaldoandrade/matchpoint/wiki/Referencia-CLI)** · **[Resolver um problema](https://github.com/osvaldoandrade/matchpoint/wiki/Operacao-e-diagnostico)**
+Match CSV and Parquet identifiers against an authenticated DAT reference on your own machine. Choose a language to explore the complete installation, usage, integration and operations guides.
 
----
+| Language · Idioma | Documentation | Install | First comparison |
+| --- | --- | --- | --- |
+| **English** | [Documentation home](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Home) | [Installation](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Installation) | [Getting started](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Getting-started) |
+| **Português** | [Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) | [Instalação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Instalacao) | [Primeiros passos](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Primeiros-passos) |
+| **Español** | [Centro de documentación](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Inicio) | [Instalación](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Instalacion) | [Primeros pasos](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Primeros-pasos) |
 
-## Encontre seu caminho
+Each language covers the same 23 topics. Use the language links at the top of a topic to open its equivalent in another language.
 
-| Quero… | Leia |
-| --- | --- |
-| Instalar e executar a primeira comparação | [Instalação](https://github.com/osvaldoandrade/matchpoint/wiki/Instalacao) → [Primeiros passos](https://github.com/osvaldoandrade/matchpoint/wiki/Primeiros-passos) |
-| Trabalhar pela interface do terminal | [Interface e atalhos](https://github.com/osvaldoandrade/matchpoint/wiki/Interface-terminal) |
-| Preparar dados e interpretar resultados | [Datasets e regras](https://github.com/osvaldoandrade/matchpoint/wiki/Datasets-e-regras) · [Resultados e integridade](https://github.com/osvaldoandrade/matchpoint/wiki/Resultados-e-integridade) |
-| Configurar a integração e proteger os segredos | [Configuração](https://github.com/osvaldoandrade/matchpoint/wiki/Configuracao) · [Autenticação](https://github.com/osvaldoandrade/matchpoint/wiki/Autenticacao-e-segredos) |
-| Pausar, retomar ou recuperar um job | [Jobs e recuperação](https://github.com/osvaldoandrade/matchpoint/wiki/Jobs-e-recuperacao) · [Diagnóstico](https://github.com/osvaldoandrade/matchpoint/wiki/Operacao-e-diagnostico) |
-| Integrar um produtor de DAT | [Produção de DAT](https://github.com/osvaldoandrade/matchpoint/wiki/Producao-de-DAT) · [Contrato PGMENC01](https://github.com/osvaldoandrade/matchpoint/wiki/Transporte-PGMENC01) |
-| Entender e evoluir o projeto | [Arquitetura](https://github.com/osvaldoandrade/matchpoint/wiki/Arquitetura) · [Desenvolvimento](https://github.com/osvaldoandrade/matchpoint/wiki/Desenvolvimento-e-testes) |
+Cada idioma reúne os mesmos 23 assuntos. Use os links no topo de uma página para abrir o mesmo assunto em outro idioma.
 
-## O significado do resultado
+Cada idioma reúne los mismos 23 temas. Usa los enlaces de idioma al principio de cada página para abrir su equivalente.
 
-```text
-customer-000042: true
-customer-000099: false
-customer-000042: true
-```
+<a id="encontre-seu-caminho"></a>
 
-`false` indica ausência na referência consultada, quando produtor e consumidor usam as mesmas regras. `true` indica **possível presença**: Bloom filters admitem falsos positivos. O limite nominal suportado é **0,1%**; isso não equivale a uma garantia de acerto por registro. Os valores acima ilustram apenas o formato.
+## Find your next step
 
-Erros de entrada, autenticação ou integridade interrompem a operação. Um resultado parcial não é um resultado completo.
+| Goal | English | Português | Español |
+| --- | --- | --- | --- |
+| Use the terminal | [Terminal interface](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Terminal-interface) | [Interface terminal](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Interface-terminal) | [Interfaz de terminal](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Interfaz-de-terminal) |
+| Run CLI commands | [CLI reference](https://github.com/osvaldoandrade/matchpoint/wiki/EN-CLI-reference) | [Referência CLI](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Referencia-CLI) | [Referencia CLI](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Referencia-CLI) |
+| Configure access | [Authentication](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Authentication-and-secrets) | [Autenticação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Autenticacao-e-segredos) | [Autenticación](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Autenticacion-y-secretos) |
+| Recover a job | [Jobs and recovery](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Jobs-and-recovery) | [Jobs e recuperação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Jobs-e-recuperacao) | [Jobs y recuperación](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Jobs-y-recuperacion) |
+| Build a DAT producer | [Producing DAT files](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Producing-DAT-files) | [Produção de DAT](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Producao-de-DAT) | [Producción de DAT](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Produccion-de-DAT) |
+| Develop MatchPoint | [Development](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Development-and-testing) | [Desenvolvimento](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Desenvolvimento-e-testes) | [Desarrollo](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Desarrollo-y-pruebas) |
 
-## Identidade e compatibilidade
+<a id="o-significado-do-resultado"></a>
 
-O produto se chama **MatchPoint**. O instalador adiciona o comando `matchpoint`. O executável compilado, o pacote Rust e o namespace de armazenamento continuam como `pgm-data`, preservando comandos e dados existentes. Os rótulos da interface são mantidos em inglês; este Wiki explica o fluxo em português.
+## Read results correctly
 
-A referência operacional é o comportamento da versão **0.1.0**. Use a barra lateral para consultar todos os guias e contratos.
+Bloom filters return possible presence for `true` and absence for `false` when the producer and consumer use the same rules. Read the [results guide](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Results-and-integrity) for the integrity guarantees and limitations.
+
+<a id="identidade-e-compatibilidade"></a>
+
+## Project and documentation
+
+The installer provides `matchpoint` and the compatible `pgm-data` command. The storage namespace stays `pgm-data`. Project code uses the [MIT License](https://github.com/osvaldoandrade/matchpoint/blob/main/LICENSE); third-party assets keep their own licenses.
+
+The terminal UI uses English labels in every documentation language. Legacy Portuguese page URLs remain available. [Translation and maintenance workflow](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Maintaining-the-Wiki).

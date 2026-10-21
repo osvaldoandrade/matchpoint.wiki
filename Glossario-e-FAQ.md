@@ -1,5 +1,9 @@
 # Glossário e perguntas frequentes
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Glossary-and-FAQ) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Glosario-y-FAQ)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ) para usar o endereço com idioma.
+
 ## Vocabulário
 
 | Termo | Significado no MatchPoint |
@@ -26,7 +30,7 @@ O produto se chama MatchPoint. O nome do executável, crate e armazenamento pres
 
 ## Posso usar identificadores que não sejam de clientes?
 
-Sim. A chave pode representar produtos, dispositivos, contas ou eventos. O requisito é uma representação compatível com o produtor da referência. Veja [Datasets e regras](https://github.com/osvaldoandrade/matchpoint/wiki/Datasets-e-regras).
+Sim. A chave pode representar produtos, dispositivos, contas ou eventos. O requisito é uma representação compatível com o produtor da referência. Veja [Datasets e regras](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Datasets-e-regras).
 
 ## `true` confirma presença?
 
@@ -42,11 +46,11 @@ A CLI prepara, lista e inspeciona jobs, mas comandos de consumo/download exigem 
 
 ## Posso retomar offline depois de fechar o programa?
 
-Não há cache DAT em disco. Pausa dentro do mesmo processo mantém a referência; após fechar, a retomada depende de novo download do snapshot exato. Veja [Jobs e recuperação](https://github.com/osvaldoandrade/matchpoint/wiki/Jobs-e-recuperacao).
+Não há cache DAT em disco. Pausa dentro do mesmo processo mantém a referência; após fechar, a retomada depende de novo download do snapshot exato. Veja [Jobs e recuperação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Jobs-e-recuperacao).
 
 ## Posso abrir um DAT local cifrado com inspect?
 
-`bloom inspect` lê DAT local sem criptografia, raw/GZip conforme o formato. PGMENC01 é aberto no fluxo autenticado de download. O produtor deve validar o envelope com implementação compatível e os [vetores do contrato](https://github.com/osvaldoandrade/matchpoint/wiki/Transporte-PGMENC01).
+`bloom inspect` lê DAT local sem criptografia, raw/GZip conforme o formato. PGMENC01 é aberto no fluxo autenticado de download. O produtor deve validar o envelope com implementação compatível e os [vetores do contrato](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Transporte-PGMENC01).
 
 ## Mais threads ou conexões sempre ajudam?
 
@@ -62,4 +66,4 @@ Não. Exclui a cópia interna e o estado daquele job. Preserva entrada original,
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

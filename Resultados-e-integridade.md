@@ -1,5 +1,9 @@
 # Resultados e integridade
 
+**[Português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Resultados-e-integridade) · [English](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Results-and-integrity) · [Español](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Resultados-e-integridad)**
+
+> Endereço preservado. Consulte a [página em português](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Resultados-e-integridade) para usar o endereço com idioma.
+
 Um job completo produz **uma linha por registro da entrada**, na mesma ordem, incluindo duplicatas. A chave escrita é a original, mesmo quando o lookup usa trim ou SHA-256.
 
 ```text
@@ -52,4 +56,4 @@ Ao excluir o estado de um job, o resultado primário externo e suas exportaçõe
 
 ---
 
-[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)
+[← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)
