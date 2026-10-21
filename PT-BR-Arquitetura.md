@@ -82,14 +82,6 @@ Esses contratos vivem neste Wiki junto de suas consequências operacionais: [Mem
 
 **Operação e reversão.** A saída registra fase, status e duração; o recibo registra commit e Rust. Não existe serviço permanente de instalação, dashboard ou alerta remoto. A reversão recompila um commit aprovado com `--ref`; uma falha de build mantém o executável anterior. Uma mudança no instalador é revertida por commit normal, sem reescrever o histórico. Detalhes estão em [Instalação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Instalacao).
 
-### Autorização de publicação de 20/10/2026
-
-O mantenedor aprovou expressamente esta publicação com a resposta **“Autorizo.”**, após receber o escopo do [PR #1](https://github.com/osvaldoandrade/matchpoint/pull/1), commit `f2ed73d`, e o registro de riscos. A autorização abrange o merge, a distribuição dos scripts e a atualização deste Wiki. Ao confirmar a visibilidade final, o mantenedor escolheu expressamente **“Manter público”** para o código da aplicação.
-
-A exceção pontual dispensa, nesta publicação, as duas aprovações humanas (uma sênior/CODEOWNER) e a comprovação completa das metas de cobertura estrutural de 90% das alterações/85% do pacote e mutação de 70%. Essas métricas não foram medidas; sete mutantes comportamentais detectados são uma amostra, sem equivalência a um score completo.
-
-A [execução de CI aprovada](https://github.com/osvaldoandrade/matchpoint/actions/runs/39526526876) passou em macOS, Linux, PowerShell Windows e segurança. Foram validados builds e instalações reais em macOS/Linux, 19 contratos do instalador, cinco contratos PowerShell e 253 testes Rust por plataforma. Não houve instalação completa em um host Windows/WSL real. A publicação entrou em `main` pelo commit `8f0b56c`, após o CI do commit `4c81e67` passar. A exceção não altera a política para alterações futuras.
-
 ---
 
 [← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Glossario-e-FAQ)

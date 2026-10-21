@@ -82,14 +82,6 @@ These contracts live in this Wiki alongside their operational consequences: [Mem
 
 **Operation and rollback.** Output records the phase, status, and duration; the receipt records the commit and Rust version. There is no permanent installation service, dashboard, or remote alert. Rollback rebuilds an approved commit with `--ref`; a build failure keeps the previous executable. An installer change is reverted through a normal commit, without rewriting history. Details are in [Installation](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Installation).
 
-### Publication authorization of 20/10/2026
-
-The maintainer explicitly approved this publication with the reply **“Autorizo.” (“I authorize.”)** after receiving the scope of [PR #1](https://github.com/osvaldoandrade/matchpoint/pull/1), commit `f2ed73d`, and the risk record. Authorization covers the merge, script distribution, and this Wiki update. When confirming final visibility, the maintainer explicitly chose **“Manter público” (“Keep public”)** for the application source.
-
-The one-time exception waives, for this publication, the two human approvals (one senior/CODEOWNER) and full evidence of the structural coverage targets of 90% of changes/85% of the package and 70% mutation. These metrics were not measured; seven detected behavioral mutants are a sample, not equivalent to a complete score.
-
-The [approved CI run](https://github.com/osvaldoandrade/matchpoint/actions/runs/39526526876) passed on macOS, Linux, Windows PowerShell, and security. Real builds and installations on macOS/Linux, 19 installer contracts, five PowerShell contracts, and 253 Rust tests per platform were validated. There was no complete installation on a real Windows/WSL host. The publication entered `main` through commit `8f0b56c`, after CI for commit `4c81e67` passed. The exception does not change policy for future changes.
-
 ---
 
 [← Documentation hub](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Home) · [Glossary](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Glossary-and-FAQ)

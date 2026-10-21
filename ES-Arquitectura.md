@@ -82,14 +82,6 @@ Estos contratos se documentan en esta Wiki junto con sus consecuencias operativa
 
 **Operación y reversión.** La salida registra la fase, el estado y la duración; el recibo registra el commit y la versión de Rust. No existe un servicio permanente de instalación, un panel ni una alerta remota. La reversión recompila un commit aprobado con `--ref`; un fallo de compilación conserva el ejecutable anterior. Un cambio en el instalador se revierte mediante un commit normal, sin reescribir el historial. Los detalles están en [Instalación](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Instalacion).
 
-### Autorización de publicación del 20/10/2026
-
-El mantenedor aprobó expresamente esta publicación con la respuesta **“Autorizo.”**, tras recibir el alcance del [PR #1](https://github.com/osvaldoandrade/matchpoint/pull/1), commit `f2ed73d`, y el registro de riesgos. La autorización abarca la fusión, la distribución de los scripts y la actualización de esta Wiki. Al confirmar la visibilidad final, el mantenedor eligió expresamente **“Mantener público”** para el código de la aplicación.
-
-La excepción puntual dispensa, en esta publicación, las dos aprobaciones humanas (una de un sénior/CODEOWNER) y la acreditación completa de los objetivos de cobertura estructural del 90% de los cambios/85% del paquete y de mutación del 70%. Estas métricas no se midieron; siete mutantes de comportamiento detectados son una muestra y no equivalen a una puntuación completa.
-
-La [ejecución de CI aprobada](https://github.com/osvaldoandrade/matchpoint/actions/runs/39526526876) superó las comprobaciones de macOS, Linux, PowerShell Windows y seguridad. Se validaron compilaciones e instalaciones reales en macOS/Linux, 19 contratos del instalador, cinco contratos PowerShell y 253 pruebas Rust por plataforma. No se realizó una instalación completa en un equipo Windows/WSL real. La publicación se incorporó a `main` mediante el commit `8f0b56c`, después de que pasara el CI del commit `4c81e67`. La excepción no modifica la política para cambios futuros.
-
 ---
 
 [← Centro de documentación](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Inicio) · [Glosario](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Glosario-y-FAQ)
