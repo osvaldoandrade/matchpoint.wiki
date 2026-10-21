@@ -28,7 +28,7 @@ La cabecera completa `body[0..32]` es el **AAD**. El nonce debe ser único en ca
 ## Orden obligatorio de validación
 
 1. Exigir al menos 92 bytes y validar el identificador mágico, la versión, el algoritmo y los ceros reservados.
-2. Validar, sin desbordamiento, `N + 92 == tamanho do corpo`.
+2. Validar, sin desbordamiento, que `N + 92` sea igual al tamaño del cuerpo.
 3. Comparar `SHA256(body[0..len-32])` con el tráiler `body[len-32..len]`.
 4. Abrir GCM con una clave de 32 bytes, nonce `body[32..44]`, texto cifrado/etiqueta `body[44..len-32]` y **AAD exacto `body[0..32]`**.
 5. Solo después autenticar la disposición interna, descomprimir cuando corresponda y validar la suma de comprobación y los límites del Bloom.
