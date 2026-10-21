@@ -23,6 +23,19 @@ Finalize ou exclua jobs pausados para liberar referências. Consulte os limites 
 
 Essas garantias cobrem mapeamentos controlados pela aplicação. Buffers temporários de HTTP/TLS/codecs/criptografia não são todos bloqueados. Dumps privilegiados, hibernação e limpeza após `SIGKILL` ou perda de energia estão fora dessa garantia. Entradas, checkpoints e resultados continuam em disco.
 
+## Limite de memória no Linux e WSL2
+
+Confira os limites do shell que inicia a aplicação:
+
+```sh
+ulimit -Sl
+ulimit -Hl
+```
+
+Os valores de Bash para memória bloqueada são expressos em KiB. O pico de mapeamentos simultâneos precisa caber no limite disponível. Se o limite hard já permitir o valor necessário, ajuste o soft no próprio terminal antes de iniciar o aplicativo. Se o hard for insuficiente, o administrador deve ajustar a política do usuário/sessão de acordo com o tamanho aprovado e iniciar uma sessão nova. Não execute o aplicativo como root para contornar a política.
+
+O instalador não concede capabilities ao binário nem muda limites globais. A falha permanece explícita quando não é possível bloquear a referência.
+
 ## Threads de CPU
 
 Use **New Job**, **Settings → Rules**, **T** em Jobs ou `--threads` para selecionar 1–256 workers. O padrão é CPUs disponíveis limitado a 32; metadados antigos sem threads usam 1.

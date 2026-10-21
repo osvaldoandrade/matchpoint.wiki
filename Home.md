@@ -4,7 +4,7 @@
 
 Compare identificadores de arquivos **CSV e Parquet** com grandes coleções de referência. Cada job usa um DAT autenticado e uma referência imutável em memória; a comparação acontece localmente, preservando ordem, duplicatas e as chaves originais.
 
-**[Começar agora](https://github.com/osvaldoandrade/matchpoint/wiki/Primeiros-passos)** · **[Referência de comandos](https://github.com/osvaldoandrade/matchpoint/wiki/Referencia-CLI)** · **[Resolver um problema](https://github.com/osvaldoandrade/matchpoint/wiki/Operacao-e-diagnostico)**
+**[Instalar com um comando](https://github.com/osvaldoandrade/matchpoint/wiki/Instalacao)** · **[Começar agora](https://github.com/osvaldoandrade/matchpoint/wiki/Primeiros-passos)** · **[Referência de comandos](https://github.com/osvaldoandrade/matchpoint/wiki/Referencia-CLI)** · **[Resolver um problema](https://github.com/osvaldoandrade/matchpoint/wiki/Operacao-e-diagnostico)**
 
 ---
 
@@ -34,6 +34,6 @@ Erros de entrada, autenticação ou integridade interrompem a operação. Um res
 
 ## Identidade e compatibilidade
 
-O produto se chama **MatchPoint**. O executável, o pacote Rust e o namespace de armazenamento continuam como `pgm-data`, preservando comandos e dados existentes. Os rótulos da interface são mantidos em inglês; este Wiki explica o fluxo em português.
+O produto se chama **MatchPoint**. O instalador adiciona o comando `matchpoint`. O executável compilado, o pacote Rust e o namespace de armazenamento continuam como `pgm-data`, preservando comandos e dados existentes. Os rótulos da interface são mantidos em inglês; este Wiki explica o fluxo em português.
 
 A referência operacional é o comportamento da versão **0.1.0**. Use a barra lateral para consultar todos os guias e contratos.

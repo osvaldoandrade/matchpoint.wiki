@@ -1,14 +1,14 @@
 # Primeiros passos
 
-Ao concluir este guia, você terá validado a instalação e saberá executar um job completo. O binário se chama `pgm-data`.
+Ao concluir este guia, você terá validado a instalação e saberá executar um job completo. O instalador fornece o comando `matchpoint`; o nome `pgm-data` continua disponível para os mesmos comandos.
 
 ## 1. Valide a instalação sem acessar serviços
 
 Siga [Instalação](https://github.com/osvaldoandrade/matchpoint/wiki/Instalacao) e confirme:
 
 ```sh
-pgm-data --version
-pgm-data --help
+matchpoint --version
+matchpoint --help
 ```
 
 Crie um pequeno dataset sintético para aprender a selecionar a chave:
@@ -43,7 +43,7 @@ URLs nos exemplos usam `example.com`; substitua-as pelas URLs aprovadas da sua i
 ## 3. Abra e configure a interface
 
 ```sh
-pgm-data tui
+matchpoint tui
 ```
 
 1. Em Home, pressione **F2**, abra **Settings → API**, preencha **DAT URL** e salve com **Ctrl+S**.
@@ -55,7 +55,7 @@ pgm-data tui
 
 O resultado primário fica em `./result-JOB_ID.txt`, fixado no diretório de início do job. Esse destino continua o mesmo depois de pausar ou reiniciar.
 
-## Alternativa pela CLI
+## Alternativa pela CLI no macOS
 
 ```sh
 pgm-data bloom configure \
@@ -67,7 +67,7 @@ pgm-data match --input customers.csv --key customer_id \
   --transform sha256 --threads 4 --output results.txt
 ```
 
-`auth credentials` solicita os segredos sem eco. `match` solicita a chave AES sem eco e imprime o estado e o destino do resultado; ele não imprime as linhas do resultado em stdout. Leia [Autenticação](https://github.com/osvaldoandrade/matchpoint/wiki/Autenticacao-e-segredos) para entender a diferença entre a sessão da TUI e as credenciais da CLI.
+A persistência de `auth credentials` usa o Keychain do macOS. Em Linux/WSL2, use o login da TUI, que mantém as credenciais em RAM durante a sessão. `auth credentials` solicita os segredos sem eco. `match` solicita a chave AES sem eco e imprime o estado e o destino do resultado; ele não imprime as linhas do resultado em stdout. Leia [Autenticação](https://github.com/osvaldoandrade/matchpoint/wiki/Autenticacao-e-segredos) para entender a diferença entre a sessão da TUI e as credenciais da CLI.
 
 **Se a operação falhar:** preserve o UUID, corrija a causa e retome o mesmo job. Veja [Jobs e recuperação](https://github.com/osvaldoandrade/matchpoint/wiki/Jobs-e-recuperacao).
 

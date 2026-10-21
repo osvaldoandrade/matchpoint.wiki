@@ -55,6 +55,31 @@ O Bloom reduz o custo de representação, mas positivos são probabilísticos. O
 
 Esses contratos vivem neste Wiki junto de suas consequências operacionais: [Memória](https://github.com/osvaldoandrade/matchpoint/wiki/Memoria-e-paralelismo), [Recuperação](https://github.com/osvaldoandrade/matchpoint/wiki/Jobs-e-recuperacao) e [Resultados](https://github.com/osvaldoandrade/matchpoint/wiki/Resultados-e-integridade).
 
+## Decisão: instalação por código-fonte e WSL2
+
+**Contexto.** A aplicação depende de locks e memória bloqueada Unix. O repositório privado impede usar seu endereço raw como bootstrap anônimo. O objetivo é permitir instalação por comando sem alterar dados ou custódia das credenciais.
+
+**Decisão.** Distribuir somente `install.sh` e `install.ps1` em um repositório de bootstrap acessível. O instalador Unix clona a aplicação com acesso autorizado, usa Rust exato e Cargo.lock e publica comandos por usuário. Windows usa Ubuntu no WSL2, escolha explícita para conservar o comportamento Unix. O instalador é opt-in; não roda na inicialização da aplicação.
+
+**Alternativas.** Um `.exe` nativo exige portar locks e memória; pacotes assinados por plataforma exigem uma esteira distinta. Continuam fora deste fluxo. Um bootstrap dentro do repositório privado exigiria autenticação antes do primeiro download.
+
+**Invariantes e limites de confiança.** O usuário confia nos scripts, no código aprovado, no toolchain Rust, nos registros de dependências e nas distribuições oficiais das ferramentas. Arquivos são obtidos por HTTPS com timeout; GitHub CLI e CMake têm versão fixada e checksum antes da extração. O login usa o fluxo padrão do GitHub; nenhum segredo é argumento do instalador. Git e Cargo podem usar a configuração que o usuário já possui. Não há compilação privilegiada, coleta de telemetria ou alteração de dados de jobs.
+
+**Modelo de ameaças.** Os ativos são os executáveis/clone do usuário, seus perfis de shell, credenciais Git e os dados da aplicação. O adversário considerado é uma origem não autorizada, download corrompido ou caminho preexistente incompatível. O prefixo deve ser privado e pertencer ao usuário instalador; outro processo com o mesmo UID pode alterar seus arquivos. A conta mantenedora do bootstrap, os upstreams oficiais, o Git/Cargo e a configuração local permanecem limites de confiança. Checksum obtido no mesmo upstream detecta corrupção, mas não é assinatura independente contra comprometimento desse upstream.
+
+| Categoria | Tratamento |
+| --- | --- |
+| Spoofing | HTTPS e autorização GitHub para o código privado |
+| Tampering | Checksums de ferramentas, Cargo.lock, identidade de commit, ownership e recusa de symlinks |
+| Repudiation | Recibo local de commit/Rust e status por fase; não constitui trilha assinada |
+| Information disclosure | Login GitHub padrão; instalador não recebe segredos do DAT; diagnóstico sem credenciais |
+| Denial of service | Download com timeout, lock exclusivo de instalação e repetição manual após falha |
+| Elevation of privilege | sudo restrito a pacotes de sistema; Cargo e aplicação executam como usuário normal |
+
+**Consequências.** A primeira compilação usa rede, CPU, memória e disco. Pacotes de sistema podem pedir sudo; macOS/WSL podem exigir uma etapa interativa e repetição do comando. Instalações têm namespace marcado, clone gerenciado e versões por commit. Diretórios sem ownership, symlinks de destino e executáveis alheios são recusados. O código novo só substitui o executável depois de compilar e responder a `--version`.
+
+**Operação e reversão.** A saída registra fase, status e duração; o recibo registra commit e Rust. Não existe serviço permanente de instalação, dashboard ou alerta remoto. A reversão recompila um commit aprovado com `--ref`; uma falha de build mantém o executável anterior. Uma mudança no instalador é revertida por commit normal, sem reescrever o histórico. Detalhes estão em [Instalação](https://github.com/osvaldoandrade/matchpoint/wiki/Instalacao).
+
 ---
 
 [← Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/Home) · [Glossário](https://github.com/osvaldoandrade/matchpoint/wiki/Glossario-e-FAQ)

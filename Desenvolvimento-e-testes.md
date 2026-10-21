@@ -16,13 +16,18 @@ O projeto fixa Rust 1.94.0, incluindo rustfmt e Clippy. Use `Cargo.lock`. Depois
 ## Verificação antes de publicar
 
 ```sh
+bash -n install.sh
+python3 tests/installers.py
+pwsh -NoProfile -File tests/installers.Tests.ps1
 cargo fmt --all -- --check
 cargo clippy --locked --all-targets --all-features -- -D warnings
 cargo test --locked --all-targets --all-features
 cargo build --locked --release --bin pgm-data --bin pgm-bench
 ```
 
-O CI em `.github/workflows/ci.yml` executa formatação, Clippy e testes em macOS para pushes e pull requests. O build release acima é uma verificação local adicional; não substitui publicação ou assinatura de uma distribuição.
+O CI em `.github/workflows/ci.yml` executa formatação, Clippy, contratos do instalador e testes em macOS e Linux para pushes e pull requests. O job de segurança executa RustSec/Cargo Audit e Gitleaks com saída redigida. Um job Windows verifica o bootstrap PowerShell com WSL simulado; isso não comprova a instalação em um host Windows real. O build release acima é uma verificação local adicional; não substitui publicação ou assinatura de uma distribuição.
+
+No Linux, os testes com filtros grandes exigem limite suficiente de memória bloqueada. O CI aumenta esse limite apenas no processo de testes; a instalação do usuário não altera a política do sistema. O teste PowerShell requer PowerShell disponível e não instala WSL.
 
 ## Que evidência os testes cobrem
 
@@ -35,6 +40,7 @@ O CI em `.github/workflows/ci.yml` executa formatação, Clippy e testes em macO
 | Jobs | Checkpoint, pausa, retomada, pin de referência, publicação e exportação sem sobrescrita |
 | Memória e concorrência | Referência compartilhada, negação de mlock, workers e limpeza |
 | Interface | Renderização em tamanhos diferentes, foco, formulários, ajuda e navegação |
+| Instalador | Git real em fixture, atualização, ref inválida, paths com espaços, autenticação negada, checksum, falha de build, ownership, lock e PATH |
 | Pacote | Instalação/uninstall restritos aos caminhos previstos |
 
 Fixtures sintéticos e servidores de loopback não provam aceitação de um serviço real. Testes de render não substituem uma sessão no terminal nativo. Verifique cada integração e plataforma no seu contexto.
