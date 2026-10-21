@@ -86,7 +86,7 @@ O mantenedor aprovou expressamente esta publicação com a resposta **“Autoriz
 
 A exceção pontual dispensa, nesta publicação, as duas aprovações humanas (uma sênior/CODEOWNER) e a comprovação completa das metas de cobertura estrutural de 90% das alterações/85% do pacote e mutação de 70%. Essas métricas não foram medidas; sete mutantes comportamentais detectados são uma amostra, sem equivalência a um score completo.
 
-A [execução de CI aprovada](https://github.com/osvaldoandrade/matchpoint/actions/runs/39524892691) passou em macOS, Linux, PowerShell Windows e segurança. Foram validados builds e instalações reais em macOS/Linux, 19 contratos do instalador, cinco contratos PowerShell e 253 testes Rust por plataforma. Não houve instalação completa em um host Windows/WSL real. A exceção não altera a política para alterações futuras.
+A [execução de CI aprovada](https://github.com/osvaldoandrade/matchpoint/actions/runs/39526526876) passou em macOS, Linux, PowerShell Windows e segurança. Foram validados builds e instalações reais em macOS/Linux, 19 contratos do instalador, cinco contratos PowerShell e 253 testes Rust por plataforma. Não houve instalação completa em um host Windows/WSL real. A publicação entrou em `main` pelo commit `8f0b56c`, após o CI do commit `4c81e67` passar. A exceção não altera a política para alterações futuras.
 
 ---
 
