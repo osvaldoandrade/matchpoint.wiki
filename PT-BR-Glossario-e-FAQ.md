@@ -40,7 +40,7 @@ O fluxo de matching obtém token e DAT; a comparação das chaves acontece local
 
 ## Posso executar tudo de forma não interativa?
 
-A CLI prepara, lista e inspeciona jobs, mas comandos de consumo/download exigem prompt oculto da chave AES em terminal. Não há flags nem variável de ambiente para injetá-la. Não prometa uma automação headless de matching sem definir outra solução de custódia da chave.
+A CLI prepara, lista e inspeciona jobs, mas comandos de consumo/download exigem prompt oculto da chave AES em terminal. Não há flags nem variável de ambiente para injetá-la.
 
 ## Posso retomar offline depois de fechar o programa?
 

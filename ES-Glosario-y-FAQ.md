@@ -40,7 +40,7 @@ El flujo de comparación obtiene el token y el DAT; la comparación de las clave
 
 ## ¿Puedo ejecutar todo de forma no interactiva?
 
-La CLI prepara, enumera e inspecciona jobs, pero los comandos de consumo o descarga requieren introducir la clave AES de forma oculta en un terminal. No hay flags ni una variable de entorno para inyectarla. No prometas una automatización de la comparación sin interfaz antes de definir otra solución de custodia de la clave.
+La CLI prepara, enumera e inspecciona jobs, pero los comandos de consumo o descarga requieren introducir la clave AES de forma oculta en un terminal. No hay flags ni una variable de entorno para inyectarla.
 
 ## ¿Puedo reanudar sin conexión después de cerrar el programa?
 

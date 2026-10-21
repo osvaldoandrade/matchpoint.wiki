@@ -47,7 +47,7 @@ No Linux, os testes com filtros grandes exigem limite suficiente de memória blo
 
 Fixtures sintéticos e servidores de loopback não provam aceitação de um serviço real. Testes de render não substituem uma sessão no terminal nativo. Verifique cada integração e plataforma no seu contexto.
 
-Se um sandbox impedir `bind` de loopback com `PermissionDenied`, execute os mesmos testes em um ambiente autorizado que permita servidores locais. Não remova cenários nem mude seu significado para contornar essa limitação.
+Os testes de rede usam servidores HTTP locais e exigem permissão para abrir portas no loopback.
 
 ## Testes e desempenho focados
 

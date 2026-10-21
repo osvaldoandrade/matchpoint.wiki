@@ -47,7 +47,7 @@ On Linux, tests with large filters require a sufficient locked-memory limit. CI 
 
 Synthetic fixtures and loopback servers do not prove acceptance by a real service. Render tests do not replace a session in a native terminal. Verify each integration and platform in its context.
 
-If a sandbox prevents loopback `bind` with `PermissionDenied`, run the same tests in an authorized environment that allows local servers. Do not remove scenarios or change their meaning to bypass this limitation.
+Network tests start local HTTP servers and require permission to bind loopback ports.
 
 ## Focused tests and performance
 

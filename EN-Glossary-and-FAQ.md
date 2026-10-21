@@ -40,7 +40,7 @@ The matching flow obtains a token and DAT; key comparison takes place locally. I
 
 ## Can I run everything noninteractively?
 
-The CLI prepares, lists, and inspects jobs, but consumption/download commands require a hidden AES key prompt in a terminal. There are no flags or environment variables to inject it. Do not promise headless matching automation without defining another key-custody solution.
+The CLI prepares, lists, and inspects jobs, but consumption/download commands require a hidden AES key prompt in a terminal. There are no flags or environment variables to inject it.
 
 ## Can I resume offline after closing the program?
 
