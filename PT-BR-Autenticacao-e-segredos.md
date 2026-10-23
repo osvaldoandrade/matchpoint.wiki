@@ -64,11 +64,6 @@ Use Base64 padrão com padding que decodifique exatamente **32 bytes**. É a cha
 
 Uma chave incorreta exige sair e entrar novamente com a chave correta. Falhas de header, comprimento ou SHA são problemas do envelope/transferência e devem ser corrigidas antes de atribuir a falha à chave. Veja [Contrato PGMENC01](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Transporte-PGMENC01).
 
-## Limites de proteção
-
-Os mapeamentos de DAT e chave controlados pela aplicação são bloqueados e zerados na liberação normal. Buffers internos de bibliotecas não são todos bloqueados. Entradas, cópias de job e exportações mantêm identificadores originais em disco e não são criptografados pela aplicação. Proteja o armazenamento conforme a sensibilidade dos dados.
-
-**Implementação:** [autenticação de matching](https://github.com/osvaldoandrade/matchpoint/blob/main/src/matching/auth.rs), [chave e envelope](https://github.com/osvaldoandrade/matchpoint/blob/main/src/matching/crypto.rs).
 
 ---
 
