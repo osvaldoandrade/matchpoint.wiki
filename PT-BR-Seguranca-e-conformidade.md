@@ -29,10 +29,6 @@ O SBOM descreve fontes e dependências resolvidas, incluindo alvos e dependênci
 
 **Critério editorial desta publicação:** cada afirmação descreve um controle existente, uma medição ou uma lacuna. A Wiki concentra a documentação por decisão do projeto; esta entrega não muda código, contratos, retenção, credenciais ou CI. Uma correção documental pode ser revertida pelo histórico da Wiki. A aceitação de risco e a implantação não decorrem da publicação.
 
-## Texto para encaminhar com os links
-
-> Disponibilizamos na Wiki do MatchPoint o dossiê de segurança da versão analisada, incluindo relatório SAST/SCA, varredura de segredos, SBOM, autenticação, rede, TLS, ciclo de vida dos dados, instalação, atualização e diagramas. O matching do executável avaliado processa CSV/Parquet localmente, sem envio de registros à API; as integrações externas tratam autenticação e obtenção da referência. O dossiê registra separadamente as evidências que dependem do proprietário da API e os controles de distribuição ainda não implementados, para que a avaliação considere o comportamento demonstrado da solução.
-
 ---
 
 [← Central de documentação](PT-BR-Home) · [Arquitetura](PT-BR-Arquitetura) · [Relatório](PT-BR-Relatorio-de-seguranca-2026-10-22)
