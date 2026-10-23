@@ -41,25 +41,34 @@ flowchart LR
 Figura 1. Componentes e fronteiras do fluxo distribuído. Escopo: CLI/TUI do commit citado, 23/10/2026 UTC. 
 
 ```mermaid
+
 sequenceDiagram
     actor Operador
     participant Cliente as MatchPoint local
     participant Token as API de token
-    participant DAT as API de referencia
+    participant DAT as API de referência
     participant Disco as Disco local
-    Operador->>Cliente: Client ID, segredo e chave DAT em entrada mascarada
-    Cliente->>Token: POST JSON client_credentials por HTTPS
-    Token-->>Cliente: Bearer, expires_in, refresh opcional
-    Cliente->>DAT: GET com Bearer; Range opcional
+
+    Operador->>Cliente: Client ID, segredo e chave DAT
+    Note over Operador,Cliente: Entrada mascarada de segredos
+
+    Cliente->>Token: POST JSON client_credentials via HTTPS
+    Token-->>Cliente: Bearer, expires_in e refresh opcional
+
+    Cliente->>DAT: GET com Bearer e Range opcional
     DAT-->>Cliente: Envelope PGMENC01
-    Note over Cliente: Autentica AES-GCM e valida referencia em RAM
+
+    Note over Cliente: Autenticação AES-GCM e validação em RAM
+
     Disco->>Cliente: CSV ou Parquet do job
-    Note over Cliente: Matching local; nenhuma chamada por registro
+    Note over Cliente: Matching local sem chamadas por registro
     Cliente->>Disco: Checkpoints e resultado
-    opt Renovacao explicita ou recuperacao do download
-        Cliente->>Token: POST JSON refresh_token no mesmo endpoint
+
+    opt Renovação explícita ou recuperação do download
+        Cliente->>Token: POST JSON refresh_token
         Token-->>Cliente: Novo access token e refresh opcional
     end
+
 ```
 
 Figura 2. Sequência principal em 23/10/2026 UTC. O download também admite POST multipart configurado; o fluxo acima mostra GET. Fonte: [auth.rs](https://github.com/osvaldoandrade/matchpoint/blob/0399be3e3e33b613cbe89ddc4978a953463928ca/src/matching/auth.rs) e [download.rs](https://github.com/osvaldoandrade/matchpoint/blob/0399be3e3e33b613cbe89ddc4978a953463928ca/src/matching/download.rs). Manutenção: mantenedor do MatchPoint.
