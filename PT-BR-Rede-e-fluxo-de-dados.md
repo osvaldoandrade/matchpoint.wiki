@@ -38,7 +38,7 @@ flowchart LR
     G -.->|Instalacao ou atualizacao: fontes e ferramentas| C
 ```
 
-Figura 1. Componentes e fronteiras do fluxo distribuído. Escopo: CLI/TUI do commit citado, 23/10/2026 UTC. Fonte: [main.rs](https://github.com/osvaldoandrade/matchpoint/blob/0399be3e3e33b613cbe89ddc4978a953463928ca/src/main.rs), [matching](https://github.com/osvaldoandrade/matchpoint/tree/0399be3e3e33b613cbe89ddc4978a953463928ca/src/matching) e [instalador](https://github.com/osvaldoandrade/matchpoint/blob/0399be3e3e33b613cbe89ddc4978a953463928ca/install.sh). Manutenção: mantenedor do MatchPoint.
+
 
 ```mermaid
 sequenceDiagram
