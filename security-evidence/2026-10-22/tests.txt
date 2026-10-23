@@ -1,0 +1,348 @@
+
+running 156 tests
+test domain::state::tests::batch_state_follows_counters ... ok
+test domain::state::tests::legal_record_transitions ... ok
+test domain::state::tests::legal_job_transitions ... ok
+test httpcall::tests::backoff_respects_retry_after_and_stays_positive ... ok
+test domain::state::tests::random_walk_stays_inside_the_table ... ok
+test domain::state::tests::illegal_record_transitions ... ok
+test domain::state::tests::completed_job_has_no_outbound_transition ... ok
+test httpcall::tests::timeout_without_idempotency_is_unknown ... ok
+test domain::tests::accepts_uuid_shape ... ok
+test httpcall::tests::status_table ... ok
+test httpcall::tests::malformed_success_is_not_success ... ok
+test httpcall::tests::pending_contract_does_not_invent_a_customer_flag ... ok
+test disk::private_file_tests::existing_files_are_preserved ... ok
+test disk::private_file_tests::symbolic_links_are_preserved_without_following_them ... ok
+test domain::cpf::tests::preserves_policy_table ... ok
+test httpcall::tests::simulated_fixture_sets_customer_only_from_evidence ... ok
+test httpcall::tests::loopback_http_requires_test_mode ... ok
+test matching::crypto::tests::key_parser_requires_canonical_base64_of_exactly_256_bits ... ok
+test breaker::tests::opens_and_ramps_instead_of_releasing_everyone ... ok
+test matching::crypto::tests::independent_empty_envelope_authenticates_but_is_not_a_valid_bloom ... ok
+test matching::crypto::tests::envelope_rejects_bad_be_header_reserved_fields_and_size_overflow ... ok
+test matching::crypto::tests::checksum_precedes_authentication_and_recomputed_sha_cannot_bypass_gcm ... ok
+test matching::crypto::tests::independent_python_vectors_decrypt_before_raw_or_gzip_bloom_decode ... ok
+test matching::crypto::tests::large_plaintext_crosses_locked_transfer_chunks_and_aad_is_not_ignored ... ok
+test matching::auth::tests::sign_out_keeps_generation_monotonic_and_clears_runtime_state ... ok
+test matching::crypto::tests::session_key_is_shared_profile_bound_and_released_by_sign_out ... ok
+test disk::private_file_tests::files_are_private_at_creation ... ok
+test matching::download::recovery_tests::interrupted_multipart_is_not_replayed ... ok
+test matching::download::tests::legacy_long_request_deadline_is_preserved_and_new_limit_is_explicit ... ok
+test matching::download::tests::cancellation_drops_transfer_and_releases_source_lock ... ok
+test matching::download::tests::range_probe_parser_mutation_harness_never_accepts_unknown_ranges_or_overflow ... ok
+test matching::crypto::tests::wrong_key_nonce_ciphertext_tag_truncation_and_plaintext_never_authenticate ... ok
+test matching::download::tests::settings_limits_nested_urls_and_form_injection_are_rejected ... ok
+test matching::download::tests::multipart_post_encodes_bounded_fields_and_keeps_auth_out_of_body ... ok
+test matching::download::recovery_tests::ignored_recovery_range_replaces_prefix_with_one_full_response ... ok
+test matching::download::tests::server_ignoring_range_uses_that_response_without_another_get ... ok
+test matching::format::tests::corrupt_headers_lengths_checksum_crc_and_trailers_fail_closed ... ok
+test matching::format::tests::independent_python_vectors_are_readable_for_every_transform ... ok
+test matching::format::tests::roundtrip_transforms_trim_capacity_and_rule_mismatch ... ok
+test matching::download::tests::delayed_headers_after_504_remain_visible_and_bytes_advance_during_body ... ok
+test matching::download::tests::parallel_parts_are_ordered_version_pinned_and_bounded ... ok
+test matching::crypto::tests::bounded_malformed_envelope_harness_never_panics ... ok
+test matching::download::recovery_tests::interrupted_get_resumes_from_exact_unaligned_offset_instead_of_restarting ... ok
+test matching::manual::tests::search_anchor_survives_resize_and_rejects_control_input ... ok
+test matching::memory::tests::locked_buffers_wipe_and_bounded_download_streams_across_chunks ... ok
+test matching::manual::tests::resize_keeps_the_manual_readable_and_wrapping_never_loses_text ... ok
+test matching::parallel::tests::drop_joins_full_reply_queue_without_a_reader ... ok
+test matching::parallel::tests::workers_share_one_bloom_and_all_references_leave_on_drop ... ok
+test matching::memory::tests::range_assembly_refuses_unaligned_consumed_or_oversized_parts ... ok
+test matching::progress::tests::all_phases_use_correct_units_and_unknown_total_never_means_complete ... ok
+test matching::progress::tests::logical_bytes_exclude_probe_and_discarded_prefix_with_parallel_updates ... ok
+test matching::progress::tests::quiet_header_wait_has_a_live_clock_and_preserves_last_http_failure ... ok
+test matching::manual::tests::search_crosses_chapters_wraps_and_preserves_identifiers_as_inert_text ... ok
+test matching::ui::tests::api_fields_remain_editable_and_visible_when_scrolled ... ok
+test matching::download::recovery_tests::encrypted_recovered_dat_matches_locally_and_releases_without_disk_staging ... ok
+test matching::manual::tests::navigation_reaches_every_chapter_and_last_line_at_all_sizes ... ok
+test matching::progress::tests::watch_retains_only_latest_value_and_separate_operations_are_isolated ... ok
+test matching::ui::tests::dat_key_paste_is_bounded_and_settings_never_expose_a_key_editor ... ok
+test matching::ui::tests::authenticated_settings_cannot_save_a_different_login_identity_or_endpoint ... ok
+test matching::ui::tests::authenticated_settings_have_no_credential_editors ... ok
+test matching::download::recovery_tests::changed_tag_range_or_total_never_reaches_matching ... ok
+test matching::ui::tests::home_starts_at_login_without_splash_and_masks_each_secret_at_all_sizes ... ok
+test matching::download::recovery_tests::missing_or_weak_validator_restarts_full_get_without_mixing_prefixes ... ok
+test matching::ui::tests::download_settings_modes_fields_and_limits_save_and_scroll_at_all_sizes ... ok
+test matching::ui::tests::home_login_never_accesses_keychain_even_when_store_is_unavailable ... ok
+test matching::format::tests::bounded_adversarial_parser_smoke_never_panics ... ok
+test matching::ui::tests::locked_navigation_commands_and_saved_credentials_cannot_skip_login ... ok
+test matching::ui::tests::login_rejects_missing_fields_and_invalid_urls_without_network ... ok
+test matching::ui::tests::login_rejects_missing_or_invalid_dat_key_without_token_request_or_storage ... ok
+test matching::ui::tests::failed_download_and_repeat_input_resume_one_prepared_job ... ok
+test matching::download::tests::missing_etag_changed_versions_wrong_ranges_and_short_parts_fail_closed ... ok
+test matching::ui::tests::job_threads_and_delete_confirmation_work_at_every_supported_size ... ok
+test matching::ui::tests::manual_keys_are_inert_and_restore_login_and_job_drafts ... ok
+test matching::ui::tests::completed_job_shows_its_real_absolute_result_and_export_default_at_every_size ... ok
+test matching::ui::tests::login_with_success_status_but_no_token_stays_on_locked_home ... ok
+test matching::ui::tests::login_with_four_fields_unlocks_and_sign_out_requires_fresh_secrets ... ok
+test matching::ui::tests::screens_render_at_four_sizes_and_preserve_simple_english_flow ... ok
+test metrics::tests::quantile_tracks_observed_bucket ... ok
+test redact::tests::redacts_bearer_and_json_secrets ... ok
+test repl::tests::completion_and_redaction ... ok
+test repl::tests::quotes_and_spaces ... ok
+test repl::tests::random_inputs_do_not_panic ... ok
+test repl::tests::unclosed_quote_is_an_error ... ok
+test timeutil::tests::epoch_and_known_instant ... ok
+test tui::art::tests::motif_painting_stays_inside_the_supplied_subrectangle ... ok
+test tui::art::tests::motifs_animate_and_reduced_motion_is_fixed ... ok
+test matching::ui::tests::stopping_and_completion_clear_live_progress_instead_of_overwriting_the_stop_notice ... ok
+test tui::commands_tests::command_menu_handles_terminal_boundaries_and_hides_secrets ... ok
+test tui::commands_tests::ctrl_shortcuts_match_legacy_actions_and_do_not_insert_text ... ok
+test tui::commands_tests::dismissal_preserves_input_then_history_and_editing_reopen_suggestions ... ok
+test tui::commands_tests::input_is_bounded_in_bytes_and_history_keeps_only_200_safe_commands ... ok
+test tui::commands_tests::advanced_prompt_labels_use_english_on_home_and_jobs ... ok
+test tui::commands_tests::slash_aliases_delegate_and_job_actions_require_selection ... ok
+test tui::commands_tests::slash_menu_filters_completes_without_execution_and_scrolls_selection ... ok
+test tui::configure::tests::secret_is_masked_and_keyboard_navigation_wraps ... ok
+test matching::ui::tests::tabs_drafts_save_cancel_navigation_and_slash_completion ... ok
+test matching::ui::tests::session_button_renews_at_the_login_endpoint_without_credential_editors ... ok
+test tui::settings_tests::compact_error_preserves_exit_and_hidden_fields_are_discoverable ... ok
+test tui::settings_tests::help_accepts_the_primary_actions_still_displayed_in_its_footer ... ok
+test matching::ui::tests::waiting_retry_download_and_matching_are_readable_before_a_job_exists ... ok
+test matching::download::recovery_tests::parallel_parts_resume_and_share_a_global_attempt_limit ... ok
+test tui::settings_tests::focused_settings_field_keeps_its_label_visible ... ok
+test tui::settings_tests::all_tabs_have_english_fields_and_reduced_motion_preferences_reopen ... ok
+test matching::ui::tests::profile_change_relocks_while_rule_and_appearance_changes_preserve_session ... ok
+test tui::settings_tests::invalid_api_profile_is_repairable_and_validation_stays_in_its_group ... ok
+test tui::settings_tests::invalid_processing_defaults_are_identified_until_replaced ... ok
+test tui::settings_tests::metadata_save_keeps_credentials_and_each_changed_identity_component_requires_a_secret ... ok
+test matching::ui::tests::rejected_and_cancelled_login_stays_locked_and_can_retry ... ok
+test tui::settings_tests::settings_tabs_keep_drafts_and_save_only_the_active_group ... ok
+test tui::tests::guard_restores_once ... ok
+test tui::settings_tests::processing_defaults_read_old_files_validate_boundaries_and_preserve_other_values ... ok
+test store::tests::pending_claim_uses_partial_index_and_down_migration_drops_tables ... ok
+test tui::tests::invalid_form_keeps_input_and_running_job_blocks_credential_changes ... ok
+test tui::tests::repl_key_completes_and_hides_secrets ... ok
+test tui::tests::render_survives_small_and_large_terminals ... ok
+test tui::tests::secret_commands_are_not_rendered_and_help_is_keyboard_accessible ... ok
+test tui::tests::standard_terminal_shows_selected_job_counts ... ok
+test tui::tests::configuration_form_masks_secret_cancels_and_saves_without_history ... ok
+test matching::download::tests::transient_get_retries_are_bounded_and_post_is_never_repeated ... ok
+test tui::tests::batch_paging_accounts_for_wrapped_large_job_summary ... ok
+test tui::ux_tests::appearance_failed_launch_retains_choices_for_retry_and_saves_motion ... ok
+test matching::format::tests::seeded_no_false_negatives_and_empirical_false_positives ... ok
+test tui::tests::large_job_summary_preserves_full_counts_in_all_supported_viewports ... ok
+test tui::ux_tests::compact_home_and_jobs_keep_complete_exit_and_checksum_shortcuts ... ok
+test tui::ux_tests::editing_a_rejected_field_removes_stale_error_without_saving ... ok
+test tui::ux_tests::home_and_compact_forms_show_errors_without_hiding_recovery ... ok
+test tui::ux_tests::home_is_a_menu_and_shifted_keys_and_backward_navigation_are_supported ... ok
+test matching::download::recovery_tests::idle_body_is_recovered_within_parent_deadline_and_cancellation_is_prompt ... ok
+test tui::ux_tests::new_job_is_first_and_home_shortcuts_match_the_visible_order ... ok
+test tui::ux_tests::diagnosis_is_in_english_and_keeps_skipped_checks_explicit ... ok
+test tui::ux_tests::pause_targets_active_job_even_after_selection_changes_and_unicode_editing_works ... ok
+test tui::ux_tests::progress_is_truthful_animated_and_visible_at_all_supported_sizes ... ok
+test tui::ux_tests::partner_home_menu_descriptions_follow_keys_and_show_real_workspace_counts ... ok
+test tui::settings_tests::invalid_processing_draft_stays_editable_and_import_inherits_saved_defaults ... ok
+test tui::ux_tests::splash_requires_explicit_continue_preserves_selection_and_ignores_paste ... ok
+test tui::ux_tests::splash_and_titles_animate_reduced_motion_is_fixed_and_home_charts_stay_static ... ok
+test tui::ux_tests::unknown_menu_keys_and_pastes_do_not_enter_or_execute_commands ... ok
+test tui::view::dashboard::tests::segment_allocation_conserves_width_and_never_assigns_empty_states ... ok
+test tui::view::dashboard::tests::snapshot_keeps_unknown_separate_and_accumulates_without_i64_overflow ... ok
+test tui::view::motion::tests::focus_feedback_settles_and_reduced_motion_has_no_transient ... ok
+test tui::view::motion::tests::title_keeps_complete_unicode_text_at_every_phase ... ok
+test tui::tests::compact_export_error_keeps_counts_and_detail_rows_accessible ... ok
+test tui::ux_tests::checksum_reports_full_hash_detects_tamper_and_missing_export ... ok
+test tui::commands_tests::slash_commands_reach_existing_executor_and_form_keeps_keyboard_focus ... ok
+test tui::ux_tests::direct_error_preserves_menu_pause_and_notifies_the_actual_cause ... ok
+test tui::ux_tests::import_form_handles_spaces_errors_and_selects_created_job ... ok
+test matching::download::recovery_tests::recovery_cannot_extend_total_deadline_or_publish_corrupt_encrypted_data ... ok
+test tui::ux_tests::failed_async_import_preserves_path_threads_and_validation_for_retry ... ok
+test tui::tests::command_results_stay_in_ui_and_selected_job_is_persisted ... ok
+test tui::ux_tests::checksum_feedback_is_cleared_when_selecting_another_job ... ok
+test tui::ux_tests::run_result_identifies_its_origin_after_selection_changes ... ok
+test tui::ux_tests::thread_form_validates_cancels_persists_and_rejects_running_job ... ok
+test tui::ux_tests::batch_paging_reaches_every_batch_on_each_supported_viewport ... ok
+test matching::progress::tests::preparation_and_matching_report_live_rows_without_changing_order_or_checkpoints ... ok
+test matching::download::recovery_tests::repeated_interruptions_and_http_failures_share_one_retry_budget ... ok
+test matching::download::tests::slow_headers_can_exceed_oauth_budget_but_total_and_idle_limits_are_distinct ... ok
+
+test result: ok. 156 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 2 tests
+test low_space_error_is_distinct_from_a_normal_result ... ok
+test two_locks_on_one_job_conflict ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+
+running 11 tests
+test authorization_requires_enabled_profile_and_exact_destinations_and_identity ... ok
+test clap_exposes_configuration_and_rejects_secret_arguments_without_echo ... ok
+test malformed_or_secret_bearing_saved_settings_fail_without_echo ... ok
+test invalid_configuration_does_not_overwrite_saved_credentials ... ok
+test saves_only_metadata_and_preserves_urls_when_credentials_change ... ok
+test failed_atomic_save_restores_both_credentials ... ok
+test old_profiles_stay_disabled_and_disable_does_not_replace_secrets ... ok
+test empty_url_defaults_allow_local_preparation_and_refuse_remote_execution ... ok
+test mismatched_destination_is_rejected_by_engine_before_network_io ... ok
+test cli_jobs_inherit_profile_and_batch_boundaries_are_exact ... ok
+test real_cli_rejects_secret_flags_without_printing_the_supplied_value ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.96s
+
+
+running 2 tests
+test aes_key_arguments_are_rejected_without_echo_or_storage ... ok
+test manual_and_all_help_paths_work_without_application_storage ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+
+running 16 tests
+test each_api_url_is_validated_without_echoing_unsafe_contents ... ok
+test dataset_builder_supports_sha256_raw_trim_and_headerless_csv ... ok
+test canonical_token_dat_urls_read_but_do_not_write_legacy_refresh_url ... ok
+test result_path_is_absolute_for_a_relative_data_root_without_changing_root_identity ... ok
+test cancellation_before_import_removes_own_incomplete_directory ... ok
+test new_binary_cli_builds_and_rejects_remote_legacy_commands_and_secret_flags ... ok
+test cli_configures_common_token_url_and_preserves_unspecified_fields ... ok
+test parquet_nulls_unsupported_columns_and_bad_csv_never_become_false ... ok
+test csv_matches_any_identifier_preserves_order_zeros_duplicates_and_escapes ... ok
+test source_policy_auth_binding_redirect_limits_and_corruption_fail_closed ... ok
+test pause_resume_verifies_pinned_filter_input_and_committed_output_prefix ... ok
+test mismatched_rules_missing_pin_mutated_input_and_bad_prefix_abort_publication ... ok
+test downloads_once_get_only_then_matches_and_resumes_offline ... ok
+test export_defaults_to_cwd_accepts_directories_and_reports_absolute_paths_without_overwriting ... ok
+test large_parquet_resumes_across_batch_and_row_group_boundaries_in_order ... ok
+test parquet_projection_and_resume_across_row_groups_and_codecs ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.29s
+
+
+running 21 tests
+test forgetting_access_discards_cached_bearer_without_revocation_or_deleting_credentials ... ok
+test failed_fresh_login_does_not_replace_previously_valid_credentials ... ok
+test invalid_refresh_falls_back_once_to_acquisition_and_no_refresh_is_not_revocation ... ok
+test acquisition_needs_only_token_url_id_and_secret_but_other_operations_need_their_urls ... ok
+test concurrent_refreshes_use_each_newly_rotated_refresh_token ... ok
+test historical_refresh_destination_is_ignored_for_routing_and_new_settings ... ok
+test home_session_fresh_jobs_refresh_rotation_and_invalid_grant_never_touch_keychain ... ok
+test refresh_response_without_replacement_preserves_the_existing_refresh_token ... ok
+test dat_401_renews_once_and_second_401_stops_without_loop ... ok
+test changed_endpoint_or_client_never_reuses_old_credentials ... ok
+test cancellation_releases_auth_state_and_process_lock_for_retry ... ok
+test service_clones_obtain_fresh_download_tokens_and_omit_empty_scope ... ok
+test common_token_endpoint_rotates_refresh_and_keeps_matching_local ... ok
+test encrypted_resume_pins_plaintext_across_nonces_and_wrong_key_never_publishes ... ok
+test pgmenc01_checksum_and_header_failures_publish_no_snapshot_or_job_output ... ok
+test restart_redownloads_and_refuses_changed_dat_without_mixing_results ... ok
+test malformed_oversized_rejected_token_responses_do_not_publish_or_echo ... ok
+test every_job_gets_a_new_token_and_dat_pause_reuses_only_its_own_memory ... ok
+test successful_http_without_usable_access_token_never_completes_sign_in ... ok
+test encrypted_downloads_authenticate_raw_gzip_native_provider_and_keep_keys_local ... ok
+test expired_access_renews_using_the_same_token_endpoint ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.25s
+
+
+running 4 tests
+test legacy_metadata_keeps_internal_results_and_empty_completed_outputs_must_exist ... ok
+test failed_publication_keeps_checkpoint_and_retries_to_the_same_pinned_destination ... ok
+test cli_job_pins_cwd_and_publishes_there_after_pause_restart_and_other_cwd_resume ... ok
+test explicit_primary_destinations_refuse_collisions_and_verify_actual_output ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.39s
+
+
+running 5 tests
+test repeated_401_does_not_loop ... ok
+test expiry_refreshes_once_and_rotates_the_refresh_token ... ok
+test invalid_grant_falls_back_to_client_credentials_once ... ok
+test stale_401_does_not_drop_a_newer_token ... ok
+test one_refresh_serves_concurrent_callers ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+
+
+running 2 tests
+test preinstall_refuses_a_foreign_binary ... ok
+test uninstall_removes_only_manifest_paths ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+
+running 21 tests
+test plain_http_off_loopback_is_rejected ... ok
+test cli_without_a_tty_does_not_open_the_interface ... ok
+test malformed_csv_keeps_the_last_committed_batch ... ok
+test idempotency_key_does_not_contain_the_cpf ... ok
+test prepare_crash_resumes_without_losing_or_duplicating_rows ... ok
+test counters_match_records ... ok
+test export_can_be_rebuilt_after_a_crash_without_new_calls ... ok
+test inflight_hang_is_unknown_on_the_next_session ... ok
+test preserves_zeros_duplicates_quotes_and_rejects_short_rows ... ok
+test pause_keeps_remaining_rows_pending ... ok
+test unconfigured_remote_access_is_refused_before_any_call ... ok
+test second_runner_is_rejected_and_merge_is_idempotent ... ok
+test redirect_is_not_followed ... ok
+test pending_contract_does_not_repeat_an_ambiguous_server_error ... ok
+test malformed_body_is_not_success ... ok
+test retry_failed_starts_a_new_generation ... ok
+test outcome_commit_failure_leaves_rows_recoverable ... ok
+test pending_contract_does_not_mark_http_200_as_customer ... ok
+test timeout_without_idempotency_becomes_unknown_and_is_not_resent ... ok
+test retries_429_then_succeeds_and_records_attempts ... ok
+test parallel_pause_finishes_workers_before_returning_and_resumes_without_unknown ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.93s
+
+
+running 6 tests
+test independently_generated_raw_and_gzip_vectors_query_digest_without_rehashing ... ok
+test provider_header_payload_checksum_memory_and_trailing_fail_closed ... ok
+test malformed_digest_stops_job_without_publishing_false_results ... ok
+test raw_or_gzip_provider_downloads_are_verified_cached_and_corruption_is_not_published ... ok
+test provider_matching_preserves_original_keys_rules_order_and_resume ... ok
+test provider_bounded_mutation_fuzz_harness_never_panics_or_exceeds_budget ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.76s
+
+
+running 9 tests
+test startup_retries_only_recognized_unlocked_deletion_stages ... ok
+test denied_mlock_fails_closed_without_creating_a_dat_cache ... ok
+test delete_is_scoped_locked_and_preserves_originals_and_external_exports ... ok
+test legacy_metadata_defaults_to_one_thread_and_only_owned_cache_names_are_retired ... ok
+test deletion_refuses_directory_symlinks_and_does_not_follow_child_links ... ok
+test cli_requires_delete_confirmation_and_valid_worker_count ... ok
+test deleting_a_paused_job_releases_its_only_resident_filter ... ok
+test pause_keeps_same_mapping_resume_changes_only_scheduling_and_error_releases ... ok
+test n_workers_preserve_csv_records_order_and_wipe_each_completed_job ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.40s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 1 test
+test exports_preserve_truecolor_foreground_and_background ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+INSTALLER TESTS
+...................
+----------------------------------------------------------------------
+Ran 19 tests in 4.567s
+
+OK

@@ -12,11 +12,13 @@ Match CSV and Parquet identifiers against an authenticated DAT reference on your
 | **Português** | [Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home) | [Instalação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Instalacao) | [Primeiros passos](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Primeiros-passos) |
 | **Español** | [Centro de documentación](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Inicio) | [Instalación](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Instalacion) | [Primeros pasos](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Primeros-pasos) |
 
-Each language covers the same 23 topics. Use the language links at the top of a topic to open its equivalent in another language.
+The core guides cover the same 23 topics in each language. Use the language links at the top of a topic to open its equivalent in another language.
 
-Cada idioma reúne os mesmos 23 assuntos. Use os links no topo de uma página para abrir o mesmo assunto em outro idioma.
+Os guias principais reúnem os mesmos 23 assuntos em cada idioma. Use os links no topo de uma página para abrir o mesmo assunto em outro idioma.
 
-Cada idioma reúne los mismos 23 temas. Usa los enlaces de idioma al principio de cada página para abrir su equivalente.
+Las guías principales reúnen los mismos 23 temas en cada idioma. Usa los enlaces de idioma al principio de cada página para abrir su equivalente.
+
+**Security review supplement (Português):** [Security dossier](PT-BR-Seguranca-e-conformidade) · [SAST/SCA report](PT-BR-Relatorio-de-seguranca-2026-10-22) · [SBOM](PT-BR-SBOM-e-componentes)
 
 <a id="encontre-seu-caminho"></a>
 

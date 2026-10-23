@@ -14,6 +14,7 @@ Compare identificadores de arquivos **CSV e Parquet** com grandes coleções de 
 
 | Quero… | Leia |
 | --- | --- |
+| Avaliar segurança para implantação | [Dossiê e respostas ao questionário](PT-BR-Seguranca-e-conformidade) · [SAST/SCA](PT-BR-Relatorio-de-seguranca-2026-10-22) · [SBOM](PT-BR-SBOM-e-componentes) |
 | Instalar e executar a primeira comparação | [Instalação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Instalacao) → [Primeiros passos](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Primeiros-passos) |
 | Trabalhar pela interface do terminal | [Interface e atalhos](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Interface-terminal) |
 | Preparar dados e interpretar resultados | [Datasets e regras](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Datasets-e-regras) · [Resultados e integridade](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Resultados-e-integridade) |

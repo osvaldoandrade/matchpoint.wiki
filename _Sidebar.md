@@ -6,6 +6,9 @@
 <summary><strong>Português</strong></summary>
 
 - [Central de documentação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Home)
+- [Segurança para implantação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Seguranca-e-conformidade)
+- [Relatório SAST/SCA](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Relatorio-de-seguranca-2026-10-22)
+- [SBOM e componentes](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-SBOM-e-componentes)
 - [Instalação](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Instalacao)
 - [Primeiros passos](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Primeiros-passos)
 - [Interface terminal](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Interface-terminal)
@@ -35,6 +38,7 @@
 <summary><strong>English</strong></summary>
 
 - [Documentation home](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Home)
+- [Security evidence (Português)](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Seguranca-e-conformidade)
 - [Installation](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Installation)
 - [Getting started](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Getting-started)
 - [Terminal interface](https://github.com/osvaldoandrade/matchpoint/wiki/EN-Terminal-interface)
@@ -64,6 +68,7 @@
 <summary><strong>Español</strong></summary>
 
 - [Centro de documentación](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Inicio)
+- [Evidencias de seguridad (portugués)](https://github.com/osvaldoandrade/matchpoint/wiki/PT-BR-Seguranca-e-conformidade)
 - [Instalación](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Instalacion)
 - [Primeros pasos](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Primeros-pasos)
 - [Interfaz de terminal](https://github.com/osvaldoandrade/matchpoint/wiki/ES-Interfaz-de-terminal)

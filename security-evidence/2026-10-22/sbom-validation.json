@@ -1,0 +1,1 @@
+{"schema":"https://raw.githubusercontent.com/CycloneDX/specification/1.6/schema/bom-1.6.schema.json","validator":"jsonschema 4.25.1 Draft7Validator","errors":0,"components":396,"dependency_nodes":397,"deterministic_regeneration_with_fixed_timestamp":"byte-identical SBOM and CSV","schema_sha256":"3e92dddbc30cf7f6a02b80f0942b1a4cfd4fb1c26f1dfc4310afa9d613cafb93"}
