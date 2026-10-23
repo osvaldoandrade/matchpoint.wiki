@@ -32,10 +32,7 @@ flowchart LR
     A -->|Access token, expires_in e refresh opcional| C
     C -->|HTTPS GET ou POST multipart: Bearer e parametros| D
     D -->|PGMENC01 criptografado| M
-    subgraph DIST[Distribuicao e ferramentas de build]
-        G[GitHub, Rust e registry Cargo]
-    end
-    G -.->|Instalacao ou atualizacao: fontes e ferramentas| C
+   
 ```
 
 Figura 1. Componentes e fronteiras do fluxo distribuído. Escopo: CLI/TUI do commit citado, 23/10/2026 UTC. 
