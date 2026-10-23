@@ -21,14 +21,6 @@ Esta página reúne as respostas de segurança do **MatchPoint 0.1.0, commit `03
 | 11. Atualização e tratamento de vulnerabilidades | **Documentado.** Atualização manual por commit, verificações antes da ativação e procedimento de triagem/correção/revalidação. O CI atual executa Cargo Audit e Gitleaks em push/PR; não há atualização automática do cliente nem varredura periódica configurada nesse workflow. | [Processo de atualização](PT-BR-Distribuicao-e-atualizacoes-seguras#processo-de-atualizacao) |
 | Diagrama de arquitetura e fluxo | **Disponível.** Fronteira da estação, armazenamento, segredos, token, DAT e distribuição separados, com sequência das chamadas. | [Diagramas](PT-BR-Rede-e-fluxo-de-dados#arquitetura-e-fronteiras) |
 
-## Como interpretar estas evidências
-
-As conclusões se aplicam ao commit citado, aos comandos executados e ao fluxo público de CLI/TUI. O código também contém biblioteca legada de processamento HTTP por registro; ela não é o caminho do executável principal. Quem incorporar essa biblioteca ou modificar o cliente precisa reavaliar a afirmação de processamento local.
-
-O SBOM descreve fontes e dependências resolvidas, incluindo alvos e dependências de desenvolvimento. Ele não atesta a composição de um binário instalado, a segurança da API, o host do cliente ou todos os subcomponentes internos de código nativo incorporado. Os relatórios não incluem credenciais, configurações privadas nem dados reais.
-
-**Critério editorial desta publicação:** cada afirmação descreve um controle existente, uma medição ou uma lacuna. A Wiki concentra a documentação por decisão do projeto; esta entrega não muda código, contratos, retenção, credenciais ou CI. Uma correção documental pode ser revertida pelo histórico da Wiki. A aceitação de risco e a implantação não decorrem da publicação.
-
 ---
 
 [← Central de documentação](PT-BR-Home) · [Arquitetura](PT-BR-Arquitetura) · [Relatório](PT-BR-Relatorio-de-seguranca-2026-10-22)
