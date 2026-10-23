@@ -38,7 +38,7 @@ flowchart LR
     G -.->|Instalacao ou atualizacao: fontes e ferramentas| C
 ```
 
-
+Figura 1. Componentes e fronteiras do fluxo distribuído. Escopo: CLI/TUI do commit citado, 23/10/2026 UTC. 
 
 ```mermaid
 sequenceDiagram
